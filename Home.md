@@ -1,4 +1,5 @@
-# Mise en place d'une gestion de ligne du temps et son intégration au sein de la mise en place au sein de la plateforme Hyperplanning (titre provisoire)
+## Titre provisoire 
+**Mise en place d'une gestion de ligne du temps et son intégration au sein de la mise en place de la plateforme Hyperplanning**
 
 ## Description du sujet
 L’EPHEC utilise actuellement l’outil Hyperplanning pour la gestion des horaires, alimenté par des données issues de StiNet, le logiciel de gestion administative de l'école, et synchronisées via une base intermédiaire vers Azure. Ce processus demande beaucoup de travail manuel de la part des horairistes et engendre une complexité dans la coordination.
