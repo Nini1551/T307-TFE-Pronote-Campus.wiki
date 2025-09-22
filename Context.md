@@ -24,3 +24,14 @@ A chacune de ces problématiques répond un enjeu. L'ensemble de ceux-ci servira
 
 ## Objectifs généraux du projet
 
+Ce Travail de Fin d'Etudes vise à aider l'équipe de développement de l'EPHEC à faciliter la gestion des horaires académiques de l'institution par les horairistes. Dans cette optique, voici les objectifs dénéraux de ce projet :  
+  
+1. Mettre en place une interface qui permet aux professeurs de fournir aux horairistes, pour l'année académique suivante et chacune de leur activités d'apprentissage , une répartition structurée du nombre d'heures dont ils ont besoin pour chaque sous-activités, et ce pour chaque semaine académique. Le professeur devra ainsi diviser ses activités d'apprentissage en **sous-activités** en fonction de besoins matériels spécifiques qui devront être décrits en destination des horairistes. Pour plus de facilités, cette organisme sera maintenant nommé **ligne du temps**. L'ensemble de toutes les lignes du temps de tous les professeurs pour une année académique est appelé le **cadre**.  
+  
+2. Assurer l’intégration technique du module à l'infrastructure existante de l’EPHEC pour garantir au grand minimum le fonctionnement fiable de celle-ci. Les nouvelles données doivent donc être intégrées à StiNet, adaptées à la base de données intermédiaire, synchronisées avec le serveur Azure et exportées vers Hyperplanning afin de permettre aux horairistes de récupérer le **cadre** sous un format utilisable.  
+  
+3. Adapter l'outil pour permettre aux professeurs de modifier leurs ligne du temps. Ces modifications doivent s'intégrer à l'infrastructure actuelle de l'EPHEC et être notifiés aux horairistes afin qu'ils puissent adapter ces changements au cas où l'élaboration des horaires aurait déjà commencé.  
+  
+4. Réaliser une analyse comparative de l’hébergement interne, par l'EPHEC, ou externe, par Index Education, des serveurs d'Hyperplanning. Cette comparaison devra présenter les avantages et inconvénients des deux possibilités, leurs coûts en ressources que ce soit en temps ou en matériel, leurs processus de sécurité et la compatibilité de l'hébergement externe avec l'utilisation actuelle d'Hyperplanning au sein de l'EPHEC. Une telle analyse doit être corroborer par le test de l'hébergement externe d'Hyperplanning en y mettant en place une infrastructure de test proche de celle hébergée en interne par l'EPHEC.  
+  
+5. Critiquer la solution actuelle de la gestion administrative des horaires par l'EPHEC. Cette étude a pour but d'analyser les qualités et les défauts de l'infrastructure actuelle afin de pouvoir à termes proposer des pistes d'améliorations et de réflexions au système global.  
