@@ -6,7 +6,7 @@ La cliente de ce projet est **Céline BONOMO**, chef de projets informatique pou
   
 L'objectif de Céline au sein de ce projet est d'automatiser au mieux certains procédés tout en responsabilisant les utilisateurs afin de libérer du temps à l'équipe de développement. Dans la situation actuelle, celle-ci a tendance à devoir intégrer et corriger elle-même certaines données au sein de StiNet, ce qui représente une perte de temps considérable sur le long terme.
 
-## Rôles principaux du projet
+## Utilisateurs principaux du projet
 
 Cette partie fait office d'archive des différents types d'utilisateur au sein de ce Travail de Fin d'Etudes. Chaque rôle doit ainsi y être défini par ses objectifs et ses contraintes.
 
