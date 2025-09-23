@@ -30,7 +30,7 @@ En tant que professeur, je souhaite, en cas d'erreur ou de changements inopportu
 
 ### Epic 4 – Analyse comparative des modes d’hébergement d’Hyperplanning
   
-En tant qu'administrateur technique, je souhaite recevoir une étude comparative pour l'hébergement des serveurs d'Hyperplanning entre, la situation externe, l'hébergement en interne des serveurs pas l'EPHEC et l'hébergement en externe par Index Education, l'éditeur de l'outil, afin de pouvoir défendre une position en termes de coût en ressources, de sécurité et de compatibilité avec la situation actuelle dans un éventuel changement ou non de situation
+En tant qu'administrateur technique, je souhaite recevoir une étude comparative pour l'hébergement des serveurs d'Hyperplanning entre, la situation externe, l'hébergement en interne des serveurs pas l'EPHEC et l'hébergement en externe par Index Education, l'éditeur de l'outil, afin de pouvoir défendre une position en termes de coût en ressources, de sécurité et de compatibilité avec la situation actuelle dans un éventuel changement ou non de situation.
 
 ### Epic 5 – Étude critique de la situation actuelle
 
