@@ -1,6 +1,18 @@
 # Identification des fonctionnalités
   
-**INSERER EXPLICATION EPIC STORIES ET USER STORIES**
+## Méthode d'analyse des fonctionnalités
+
+Afin de préparer au mieux la définition des différentes fonctionnalités de ce projet, il sera utilisé ici la méthode, issue de la méthodologie dite **Agile**, vue au sein du bachelier en Technologies de l'Informatique. De cette manière chaque besoin de Céline BONOMO sera traduit en **Epic Story**. Ces Epics sont des thèmes globaux de fonctionnalités qui permettent de rassembler les **Users Stories**. Celles-ci, aussi raccourcies en **US**, sont une représentation de chaque fonctionnalité du projet et sont nommées via le format très spécifique suivant : 
+* *En tant que [**rôle**] je souhaite [**action**] afin de [**objectif**]*.  
+  
+Pour faciliter le plus possible ma communication avec la cliente, Céline, ainsi que le développement du projet chaque US sera corroborer de plusieurs paramètres : 
+* l'**Epic** à laquelle l'US appartient.
+* Les **critères d'acceptation** qui définissent les caractéristiques minimum de validation de l'US.
+* Les **cas d'utilisation** qui donnent un exemple concret d'application de la fonctionnalité.
+* La **priorité** qui sera définie par la position de l'US dans la liste. Les US seront triées par ordre décroissant de priorité.
+* L'**estimation de complexité** qui sera donné sous forme de **story points**. Il s'agit de points arbitraires donnés par une équipe, ici moi-même, afin de pouvoir identifier au mieux à terme la difficulté et le temps de réalisation des différentes US.  
+  
+L'évolution de la réalisation des US de ce projet est disponible dans le [GitHub Project](https://github.com/users/Nini1551/projects/16) dédié au projet.
 
 ## Epic Stories du projet
 
