@@ -1,9 +1,12 @@
 # 18/09 : EPHEC - Louvain-la-Neuve - L101
 ## Présence
-* BONOMO Céline - Cliente du TFE ; Business analyst de l'EPHEC
+* BONOMO Céline - Cliente du TFE ; Chef de projets informatiques de l'EPHEC
 * HUYBRECHTS Louis - Auteur du TFE
 
-## Compte-Rendus
+## Questions préparatoires
+**/**
+
+## Compte-Rendu
 
 ### Contexte
 * L'EPHEC est organisé en **secteurs**, eux mêmes composés de **départements** répartis sur plusieurs **implantations**.
