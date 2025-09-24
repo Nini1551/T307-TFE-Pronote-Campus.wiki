@@ -43,6 +43,24 @@ Cette manière de faire s'approche de la manière de fonctionner **Scrum** qui d
 
 ## Outils de suivi
 
+### Gestionnaire de versions - GitHub
+
+Un **gestionnaire de versions** permet d'archiver les différentes versions d'un ensemble de fichiers. Dans le milieu de l'informatique, il permet, entre autre, d'héberger et d'archiver le code source des différents logiciels et projet de l'auteur. Un tel outil permet en autre le retour en arrière en cas de problème et garantit une copie en ligne du projet en cas de perte de données. Pour ce Travail de Fin d'Etudes, l'ensemble des fichiers du projet sera hébergé via le gestionnaire de versions **GitHub** sur un répertoire dédié  
+  
+**Lien** : [T307-TFE-Pronote-Campus](https://github.com/Nini1551/T307-TFE-Pronote-Campus).
+
+### Documentation de l'évolution du projet
+ 
+Dans le cadre d'un Travail de Fin d'Etudes individuel, il est très facile d'oublier des informations et de perdre des données pourtant cruciales. Afin d'éviter cette situation, il est préférable de passer par un système de **documentation de l'évolution du projet**. Pour ce faire j'ai décidé de passer par un **Wiki GitHub** dédié directement lié au répertoire du projet. Celui-ci permet de réaliser des pages au format d'affichage simple **Markdown**, de générer une table des matières et garder chaque version des pages générées même après modification. Dans ce Wiki, seront archivés les comptes-rendus de chaque réunion du projet, les différentes analyses nécessaires aux contraintes académiques ainsi que celles demandées par la cliente du projet et d'autres pages diverses qui faciliterait l'organisation du Travail de fin d'études.  
+  
+**Lien** : [Wiki - T307-TFE-Pronote-Campus](https://github.com/Nini1551/T307-TFE-Pronote-Campus/wiki).
+
+### Time tracker
+
+Un **time tracker** permet d'enregistrer le temps passé sur chaque tâche ou activité d'un projet. Ce genre d'outil fournit des éléments statistiques utiles pour s'auto-évaluer vis-à-vis de différentes tâches et justifier le temps de travail abattu devant les personnes responsables. Pour ce faire, j'ai décidé d'utiliser pour ce projet **Clockify** qui me permet facilement d'enregistrer en ligne le temps passé sur les différentes tâches du Travail de Fin d'Etudes. L'outil me permet aussi de classer ces tâches par projets et par activités dans ce projet.  
+  
+**Lien** : J'utilise un espace de travail personnel et je ne souhaite pas afficher l'entièreté de la répartition de mes activités. Pour tout de même justifier le temps de travail, je déposerai une capture d'écran récapitulative du temps de travail spécifiquement pour le Travail de Fin d'Etudes à plusieurs moments clés du projet.
+
 ## Planning récapitulatif du Travail de Fin d'Etudes
 
 J'ai l'ambition de défendre ce Travail de Fin d'Etudes durant la session de janvier. Seront dés lors repris dans ce tableau récapitulatif les échéances académiques, dont le calendrier est placé ci-joint, ainsi que les différentes échéances convenus avec la cliente du projet ou le rapporteur et les différentes réunions et moment important qui ont pu avoir lieu. Ce planning sera tenu à jour et corroboré au fur et à mesure de l'avancement du projet.  
