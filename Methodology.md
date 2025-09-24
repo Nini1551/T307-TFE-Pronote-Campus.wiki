@@ -19,7 +19,7 @@ Dans le cadre de ce Travail de Fin d'Etudes, certains points ne peuvent s'appliq
 
 ### Application concrète de la méthodologie
   
-Je souhaite alors proposé certaines **adaptations à la méthodologie Agile** :
+Je souhaite alors proposer certaines **adaptations à la méthodologie Agile** :
 - Les itérations courtes seraient alignées à mes rendez-vous académiques et s'organiseraient ainsi : 
   - Une répartition en **sprints**, autre terme pour les itérations successives, qui serait présenter toutes les deux semaines à mon rapporteur académique. Cette étape pourrait être appelé **sprint review**.
   - Ces sprints seraient organisés via des réunions hebdomadaires avec ma cliente se ferait ainsi : 
