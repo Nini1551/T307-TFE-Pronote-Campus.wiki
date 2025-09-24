@@ -53,7 +53,31 @@ Un **gestionnaire de versions** permet d'archiver les différentes versions d'un
  
 Dans le cadre d'un Travail de Fin d'Etudes individuel, il est très facile d'oublier des informations et de perdre des données pourtant cruciales. Afin d'éviter cette situation, il est préférable de passer par un système de **documentation de l'évolution du projet**. Pour ce faire j'ai décidé de passer par un **Wiki GitHub** dédié directement lié au répertoire du projet. Celui-ci permet de réaliser des pages au format d'affichage simple **Markdown**, de générer une table des matières et garder chaque version des pages générées même après modification. Dans ce Wiki, seront archivés les comptes-rendus de chaque réunion du projet, les différentes analyses nécessaires aux contraintes académiques ainsi que celles demandées par la cliente du projet et d'autres pages diverses qui faciliterait l'organisation du Travail de fin d'études.  
   
-**Lien** : [Wiki - T307-TFE-Pronote-Campus](https://github.com/Nini1551/T307-TFE-Pronote-Campus/wiki).
+**Lien** : [Wiki - T307-TFE-Pronote-Campus](https://github.com/Nini1551/T307-TFE-Pronote-Campus/wiki). 
+
+### Gestionnaire des tâches 
+
+Afin de préparer au mieux la définition des différentes fonctionnalités de ce projet, il sera utilisé ici la méthode, issue de la méthodologie dite **Agile**, vue au sein du bachelier en Technologies de l'Informatique : **Kanban**. De cette manière chaque besoin de la cliebte sera traduit en **Epic Story**. Ces Epics sont des thèmes globaux de fonctionnalités qui permettent de rassembler les **Users Stories**. Celles-ci, aussi raccourcies en **US**, sont une représentation de chaque fonctionnalité du projet et sont nommées via le format très spécifique suivant : 
+* *En tant que [**rôle**] je souhaite [**action**] afin de [**objectif**]*.  
+  
+Pour faciliter le plus possible ma communication avec la cliente, Céline, ainsi que le développement du projet chaque US sera corroborer de plusieurs paramètres : 
+* l'**Epic** à laquelle l'US appartient.
+* Les **critères d'acceptation** qui définissent les caractéristiques minimum de validation de l'US.
+* Les **cas d'utilisation** qui donnent un exemple concret d'application de la fonctionnalité.
+* La **priorité** qui sera définie par la position de l'US dans la liste. Les US seront triées par ordre décroissant de priorité.
+* L'**estimation de complexité** qui sera donné sous forme de **story points**. Il s'agit de points arbitraires donnés par une équipe, ici moi-même, afin de pouvoir identifier au mieux à terme la difficulté et le temps de réalisation des différentes US.
+
+Pour ce faire, il faut passer par un **gestionnaire de tâches**. Il s'agit d'un outil qui permet de générer les US du projet, de les classer par priorité ou encore par Epics et de modifier le statut de chacune d'entre-elles. Chaque US va, en effet passer par plusieurs statuts qui traduisent chacun un moment de son évolution : 
+
+* le **Backlog** reprend l'ensemble des idées, réalistes ou non, proposées au sein du projet.
+* Une US **Ready** signifie que celle-ci a été validée par la cliente et qu'elle peut être démarrée. Cette validation se fait lors d'un **sprint planning**.
+* Une US **In Progress** signifie qu'elle est en train d'être travaillé. Puisqu'il n'a, dans ce projet, qu'un seul développeur, il ne peut y avoir qu'une seule US à la fois dans cette catégorie.
+* Une US **In Review** est considéré par son développeur comme terminé et doit être validée par la cliente lors d'un **sprint review**. Si ce n'est pas le cas, l'US est considéré de nouveau comme prête.
+* Une US **Done** est considéré comme terminée et fonctionnelle.  
+
+Pour ce Travail de Fin d'Etudes, j'ai décidé d'utiliser **GitHub Project**. Directement issue de la suite applicative **GitHub**, ce logiciel me permet de lier mes User Stories directement à mes envois de code sur le répertoire dédié. Ces envois de code sont appelés **commits**. Il est donc plus facile de passer par cet outil qui permet directement d'accéder à un modèle tiré de la méthodologie Kanban.
+  
+**Lien** : [TFE - ProNote Campus](https://github.com/users/Nini1551/projects/16/views/1)
 
 ### Time tracker
 
