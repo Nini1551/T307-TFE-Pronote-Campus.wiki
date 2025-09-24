@@ -35,8 +35,34 @@ Cette manière de faire s'approche de la manière de fonctionner **Scrum** qui d
 
 ## Première itération fonctionnelle (Minimum Viable Product)
 
+[APRES REUNION 25/09]
+
 ## Versions successives intermédiaires
+  
+[APRES REUNION 25/09]
 
 ## Outils de suivi
 
-## Planning du Travail de Fin d'Etudes
+## Planning récapitulatif du Travail de Fin d'Etudes
+
+J'ai l'ambition de défendre ce Travail de Fin d'Etudes durant la session de janvier. Seront dés lors repris dans ce tableau récapitulatif les échéances académiques, dont le calendrier est placé ci-joint, ainsi que les différentes échéances convenus avec la cliente du projet ou le rapporteur et les différentes réunions et moment important qui ont pu avoir lieu. Ce planning sera tenu à jour et corroboré au fur et à mesure de l'avancement du projet.  
+  
+| Date      | Échéance | Commentaires | 
+|-----------|----------|--------------|
+| 18/09     | Présentation du sujet | avec Céline BONOMO |
+| **19/09** | **Soumission du sujet** | Fait dans les temps |
+| 25/09     | Evaluation des besoins et des livrables du projet | avec Céline BONOMO |
+| **30/09** | **Pitch des sujets** | |
+| 30/09     | Relecture du cahier des charges | avec M. GOUSENBOURGER |
+| **03/10** | **Soumissions du cahier des charges** | |
+| **18/11** | **Evaluation du sujet du CDC** | |
+| **25/11** | **Soumission de l'analyse** | |
+| **09/12** | **Evaluation de l'analyse** | |
+| **10/12** | **Soumission du titre final** | |
+| **12/12** | **Relecture du rapport par le rapporteur** | |
+| **05/01 (11h-11h30)** | **Dépôt du rapport** | |
+| **XX/01** | **Défense à blanc** | A définir avec le rapporteur |
+| **XX/01** | **Défense finale** | Fin janvier |
+
+
+<img width="977" height="548" alt="image" src="https://github.com/user-attachments/assets/c9b43111-7156-4320-8f5f-25ed65ab358c" />
