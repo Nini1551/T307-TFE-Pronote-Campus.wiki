@@ -10,4 +10,5 @@
   - [Réunion du 18/09](Meeting-250918)
   - [Réunion du 25/09](Meeting-250925)
 - **Autres**
+  - [Bibliographie](Bibliography)
   - [Template des réunions](Meeting-Template)
