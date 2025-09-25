@@ -2,7 +2,7 @@
 
 ## Présentation du client
 
-La cliente de ce projet est **Céline BONOMO**, chef de projets informatiques pour l'EPHEC. Dans le cadre de ce **Travail de Fin d'Etudes**, elle représente l'EPHEC et joue l'intermédiaire principale avec les utilisateurs finaux. De par sa position dans l'entreprise, Céline y a évidemment une grande connaissance technique et historique du fonctionnement de l'infrastructure et de la méthodologie de développement de l'institution.  
+La cliente de ce projet est **Céline BONOMO**, Business analyst pour l'EPHEC. Dans le cadre de ce **Travail de Fin d'Etudes**, elle représente l'EPHEC et joue l'intermédiaire principale avec les utilisateurs finaux. De par sa position dans l'entreprise, Céline y a évidemment une grande connaissance technique et historique du fonctionnement de l'infrastructure et de la méthodologie de développement de l'institution.  
   
 L'objectif de Céline au sein de ce projet est d'automatiser au mieux certains procédés tout en responsabilisant les utilisateurs afin de libérer du temps à l'équipe de développement. Dans la situation actuelle, celle-ci a tendance à devoir intégrer et corriger elle-même certaines données au sein de StiNet, ce qui représente une perte de temps considérable sur le long terme.
 
