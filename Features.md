@@ -10,7 +10,7 @@ En tant que professeur, je souhaite disposer d'une interface qui me permette de 
 
 ### Epic 2 – Intégration technique à l’infrastructure actuelle de l'EPHEC
   
-En tant qu'horairiste, je souhaite recevoir le cadre de l'année académique suivante, soit l'ensemble des lignes du temps des professeurs, au sein de l'outil Hyperplanning afin de pouvoir concevoir plus facilement les horaires de l'année académique suivante.  
+En tant qu'horairiste, je souhaite recevoir l'ensemble des lignes du temps de l'année académique suivante, soit l'ensemble des lignes du temps des professeurs, au sein de l'outil Hyperplanning afin de pouvoir concevoir plus facilement les horaires de l'année académique suivante.  
 
 ### Epic 3 – Modification et suivi des lignes du temps
 
