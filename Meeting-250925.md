@@ -4,15 +4,17 @@
 * HUYBRECHTS Louis - Auteur du TFE
 
 ## Questions préparatoires
-- Quelles sont les différentes contraintes du projet ?
-  - A quel degré de nouveaux ajouts technologiques pourraient se faire ?
-  - Y a-t-il un budget envisageable dans l'application des solutions du projet ?
-  - Y a-t-il des échéances quelconques d'ici janvier de cette année ? D'ici juin ? D'ici aout ?
-  - Quelles sont les réglementation légales appliquées pour le moment ? (RGPD, ROI de l'EPHEC, charte Communauté Wallonie-Bruxelles, ...)
-- Peut-on envisager un rythme de réunion ? (hebdomadaire où toutes les deux semaines)
-- Peut-on envisager un planning de remise ?
-  - Quelles seraient les caractéristiques d'un premier prototype, ou **Minimum Viable Product** ?
-  - Peut-on ensuite prioriser les différents ajouts en fonctionnalités ?  
+* **Les contraintes du projet**
+  * Sous quel langage est codé StiNet ?
+  * En plus de StiNet, du serveur Azure, de la base de données intermédiaires et des 3 serveurs Hyperplanning, y a-t il une autre dépendance au fonctionnement actuel de la gestion des horaires de l'EPHEC.
+  * Ce projet dispose-t-il d'un budget ?
+  * L'EPHEC dispose-t-elle encore de serveurs libres et aurais-tu une estimation ?
+  * Y a-t-il des réglementations dont tu serais au courant qui pourrait concerner ce projet ? (RGPD, ROI de l'EPHEC, charte Communauté Wallonie-Bruxelles, ...)
+* **La méthodologie**
+  * Pourrions-nous convenir d'une réunion par semaine en plus des éventuelles questions courtes que je pourrais-t'envoyer par message ?
+* **La répartition des différents livrables**
+  * Pourrions nous convenir d'un premier prototype qui serait le Minimum Viable Product du projet ?
+  * Quelles seraient ensuite les itérations suivantes que tu désirerais pour ce projet ? 
 
 ## Compte-Rendu
 
