@@ -7,7 +7,7 @@
 La principale méthode de gestion de projet vue au sein du bachelier en Technologies de l'Informatique est la méthode **Agile**. Contrairement aux autres méthodes antérieures dites *en cascade* qui sont basées sur de la surplanification et de la livraison en bloc, elle privilégie d'autres valeurs fondatrices : 
 * Les individus doivent interagir le plus possible.
 * Il faut privilégier la livraison de logiciels opérationnels plutôt qu'une documentation exhaustive.
-* Le **client**, ou **product owner** fait partie de l'évolution du projet et doit être actif à la réalisation de celui-ci.
+* Le **client**, ou **product owner**, fait partie de l'évolution du projet et doit être actif à la réalisation de celui-ci.
 * Un changement peut arriver à tout moment du développement et l'équipe doit s'adapter à celui-ci.
 
 ### Adaptation au cadre du Travail de Fin d'ETUDES
