@@ -1,6 +1,6 @@
 # Identification des fonctionnalités
   
-Pour plus d'explication concernant la méthodologie utilisée pour l'identification des fonctionnalités de ce Travail de Fin d'Etudes, le lecteur est invité à lire le chapitre dédié au [gestionnaire de tâches utilisé](https://github.com/Nini1551/T307-TFE-Pronote-Campus/wiki/Methodology#gestionnaire-des-t%C3%A2ches).
+Pour plus d'explication concernant la méthodologie utilisée pour l'identification des fonctionnalités de ce Travail de Fin d'Etudes, le lecteur est invité à lire le chapitre dédié à la [méthodologie de gestion des tâches](https://github.com/Nini1551/T307-TFE-Pronote-Campus/wiki/Methodology#pr%C3%A9sentation-de-la-m%C3%A9thodologie-de-gestion-de-t%C3%A2ches).
 
 ## Epic Stories du projet
 
