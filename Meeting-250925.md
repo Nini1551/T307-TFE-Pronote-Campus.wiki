@@ -83,20 +83,59 @@
 * Céline souhaiterait la mise en place d'un **environnement de test de l'infrastructure de l'EPHEC**. Cependant, ceci sort du cadre de ce Travail de Fin d'Etudes.
 
 ### Itérations du projet
-* S1 : Exploration point dentree + point de sortie 
-* S2 : premiere Maquette + process
 * S3 : interface entrée professeur + Comparation d'hébergement
 * S4 : Envoi d'un batch de données vers Hyperplanning
 * S5 : Test de la solution mise en place
 * S6 : Critique de la situation de gestion des horaires.
 
-#### MVP
-* Simple et clair pour les utilisateurs finaux (professeurs + horairistes)
-* Ligne de temps pour cours et cours commun
-* Ligne du temps envoyés par package (date limite)
-* Envoi unitaire de ligne du temps via update
-* Comparatif hebergement : argumentation + exemple interne simulé
-* Critique situation actuelle : argumentation avec pistes daméliorations
+#### Séparation en Sprint
+
+##### Sprint 1 (30/09 - 14/10)
+
+* **03/10** - Soumission du cahier des charges du projet
+* Découverte d'**E-perso** et de l'infrastructure de l'EPHEC : de **StiNet**, du serveur **Azure** et de la **base de données intermédiaire**.
+* Découverte d'**Hyperplanning**.
+* Réalisation de maquettes pour les interfaces utilisateurs.
+* Recherche concernant l'offre d'Index Education d'hébergement externe chez eux.
+* Mise en place d'un **serveur sur machine virtuelle** et installation d'un Hyperplanning
+
+##### Sprint 2 (14/10 - 28/10)
+
+* Réalisation d'un schéma de base de données et des processus techniques issus de l'intégration des **lignes du temps**
+* Réalisation de l'interface d'entrée des professeurs.
+* Simulation d'un serveur Hyperplanning hébergé en externe
+* Test du serveur avec une méthodologie qui s'approche de celle de l'EPHEC
+* Possibilité de modifier une ligne du temps par le professeur sur l'interface.
+
+##### Sprint 3 (28/10 - 11/11)
+
+* Intégration de l'interface d'entrée aux bases de données de l'EPHEC.
+* Réception d'un ensemble de **lignes du temps** sur Hyperplanning depuis l'interface utilisateur.
+* Test des cas particuliers et adaptation du programme
+
+##### Sprint 4 (11/11 - 25/11)
+
+* Etude critique de la gestion des horaires par l'EPHEC
+* Proposition d'autres solutions possibles.
+* **25/11** - Soumission de l'analyse
+* Gestion de la modification des lignes du temps, hors délai, par les **directeurs de département**
+
+##### Sprint 5 (25/11 - 09/12)
+
+* Notification des modifications hors-délai aux **horairistes**
+* Mise en place d'une environnement de test
+
+#### Minimum Viable Product
+
+* Les professeurs doivent pouvoir proposer des lignes du temps pour chacune de leurs activité académiques.
+* Le cas des cours commun doit être géré.
+* L'ensemble des lignes de temps doit pouvoir être réceptionné sur Hyperplanning par les horairistes.
+* Dans les délais, les professeurs doivent pouvoir modifier leur lignes du temps.
+* Hors délai, les directeurs de département doivent pouvoir modifier les lignes du temps des cours de leur département.
+* Ces modifications hors délai doivent être prises en compte par les horairistes.
+* Un comparatif entre les solutions d'hébergement en interne, par l'EPHEC, ou en externe, par Index Education, du serveur d'Hyperplanning doit être proposé à Cécile.
+* Un serveur de test doit simuler le comportement d'un serveur Hyperplanning qui serait hébergé en externe par Index education.
+* Une critique de la situation actuelle de la gestion des horaires )à l'EPHEC doit être proposée à Cécile afin de l'amener vers des pistes d'améliorations.
 
   
 
