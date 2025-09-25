@@ -6,7 +6,7 @@ La Haute Ecole EPHEC est une institution d'enseignement supérieur qui comprend 
   
 La gestion administrative de l'EPHEC repose sur un logiciel interne propriétaire, **StiNet**, qui centralise les données. Celui-ci a sa base de données synchronisé sur une base de données Microsoft **Azure** via une **base de données intermédiaire**, elle aussi propriétaire, qui va permettre de régulièrement synchroniser les données entre les deux plateformes.
 
-L'organisation des **horaires** de l'EPHEC est géré via le logiciel **Hyperplanning**, de l'entreprise **Index Education**, et est hébergé en interne à l'EPHEC sur trois serveurs : un pour l'**année actuelle**, un pour l'**année écoulée** et un de **test**. Les données y sont exportés depuis StiNet et servent de base brute aux **horairistes** de l'EPHEC qui sont responsables de la construction des dits horaires. Le pôle développement de l'EPHEC travaille actuellement sur une réforme de ce système administratif et cherche à faciliter au plus le travail des horairistes.
+L'organisation des **horaires** de l'EPHEC est géré via le logiciel **Hyperplanning**, de l'entreprise **Index Education**, et est hébergé en interne à l'EPHEC sur trois applications : une pour l'**année actuelle**, une pour l'**année écoulée** et une de **test**. Les données y sont exportés depuis StiNet et servent de base brute aux **horairistes** de l'EPHEC qui sont responsables de la construction des dits horaires. Le pôle développement de l'EPHEC travaille actuellement sur une réforme de ce système administratif et cherche à faciliter au plus le travail des horairistes.
 
 ## Problématique et Enjeux
 
@@ -14,7 +14,7 @@ La construction et la modification d'un horaire académique dans une institution
 * Les horairistes doivent traiter et saisir manuellement les informations afin de construire les horaires.
 * Les professeurs n'ont pas d'autonomie vis à vis de la création de leur horaire autre qu'un commentaire qu'ils peuvent laisser. C'est alors aux horairistes de traiter ces données brutes. Il existe un manque de communication directe entre les professeurs et les horairistes.
 * La synchronisation indirecte entre StiNet, Azure et Hyperplanning augmente la complexité technique et le risque d'erreur.
-* Les serveurs d'Hyperplanning sont actuellement hébergés en interne par l'EPHEC. Or, Index Education proposer un hébergement externe des serveurs. L'EPHEC ne s'est, pour le moment pas intéressé à cette situation.
+* Les applications d'Hyperplanning sont actuellement hébergés en interne par l'EPHEC. Or, Index Education proposer un hébergement externe du serveur. L'EPHEC ne s'est, pour le moment pas intéressé à cette situation.
   
 A chacune de ces problématiques répond un enjeu. L'ensemble de ceux-ci servira de fil rouge tout au long de ce Travail de Fin d'Etudes afin d'en définir les objectifs et les contraintes du projet. Ces enjeux sont alors les suivants : 
 * La charge de travail des horairistes doit être réduite
@@ -32,6 +32,6 @@ Ce Travail de Fin d'Etudes vise à aider l'équipe de développement de l'EPHEC 
   
 3. Adapter l'outil pour permettre aux professeurs de modifier leurs ligne du temps. Ces modifications doivent s'intégrer à l'infrastructure actuelle de l'EPHEC et être notifiés aux horairistes afin qu'ils puissent adapter ces changements au cas où l'élaboration des horaires aurait déjà commencé.  
   
-4. Réaliser une analyse comparative de l’hébergement interne, par l'EPHEC, ou externe, par Index Education, des serveurs d'Hyperplanning. Cette comparaison devra présenter les avantages et inconvénients des deux possibilités, leurs coûts en ressources que ce soit en temps ou en matériel, leurs processus de sécurité et la compatibilité de l'hébergement externe avec l'utilisation actuelle d'Hyperplanning au sein de l'EPHEC. Une telle analyse doit être corroborer par le test de l'hébergement externe d'Hyperplanning en y mettant en place une infrastructure de test proche de celle hébergée en interne par l'EPHEC.  
+4. Réaliser une analyse comparative de l’hébergement interne, par l'EPHEC, ou externe, par Index Education, du serveur d'Hyperplanning. Cette comparaison devra présenter les avantages et inconvénients des deux possibilités, leurs coûts en ressources que ce soit en temps ou en matériel, leurs processus de sécurité et la compatibilité de l'hébergement externe avec l'utilisation actuelle d'Hyperplanning au sein de l'EPHEC. Une telle analyse doit être corroborer par le test de l'hébergement externe d'Hyperplanning en y mettant en place une infrastructure de test proche de celle hébergée en interne par l'EPHEC.  
   
 5. Critiquer la solution actuelle de la gestion administrative des horaires par l'EPHEC. Cette étude a pour but d'analyser les qualités et les défauts de l'infrastructure actuelle afin de pouvoir à termes proposer des pistes d'améliorations et de réflexions au système global.  
