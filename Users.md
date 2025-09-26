@@ -14,6 +14,10 @@ Cette partie fait office d'archive des différents types d'utilisateur au sein d
 
 Un **professeur** est un membre de l'équipe pédagogique de l'EPHEC qui a la responsabilité d'au moins une **activité académique**. Il doit avoir des accès à l'intranet de l'EPHEC. Ce sont les utilisateur finaux de l'interface de gestion des **lignes du temps** qu'ils doivent pouvoir générer et modifier.
 
+### Directeurs de département
+
+Un **directeur de département** est responsable de la gestion d'un **département** de l'EPHEC. Il a des accès dédiés au sein de l'infrastructure administrative de l'EPHEC. Dr par sa position dans l'institution, il a une bonne connaissance du fonctionnement de celle-ci mais n'en maîtrise pas necessairement tous les tenants et aboutissants techniques. En tant que supérieur hiérarchique direct, il a un droit de regard concernant les décisions des **professeurs** qui sont responsables d'au moins une activité académique au sein de son département. Les directeurs de département pourraient faire partie, dans certains cas critiques, des utilisateurs finaux de l'interface de gestion des **lignes du temps**.
+
 ### Horairistes
 
 Un **horairiste** est un membre de l'équipe administrative de l'EPHEC qui a la responsabilité de la création des grilles horaires de l'ensemble des départements de l'EPHEC pour chaque année académique. Pour ce faire, les horairistes utilisent un logiciel tiers dédié : **Hyperplanning**. Ils ont les connaissances nécessaire à la gestion des données brutes directement issues de **StiNet**. Ce sont les utilisateurs finaux de l'intégration administrative des **lignes du temps** vers StiNet et Hyperplanning.
