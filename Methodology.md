@@ -69,6 +69,13 @@ Le **Minimum Viable Product**, ou **MVP**, représente la première itération f
   * Si le professeur est encore dans le délai académique, alors il doit pouvoir modifier de lui-même ces lignes du temps tout en gardant un historique des modifications de ces lignes du temps.
   * Sinon, le professeur doit passer par son directeur de département qui devra modifier ces lignes du temps via ses accès propres.
   * Ces modifications hors-délais doivent être prises en compte par les horairistes.
+* Une étude comparative des solutions d'hébergement du serveur Hyperplanning doit être proposé à Céline. La comparaison doit être faite entre la solution actuelle d'hébergement interne, par l'EPHEC, ou d'hébergement externe, par Index Éducation.
+  * L'étude doit comparer les différentes solutions par leurs coûts respectifs au niveau budgétaire et matériel, leur gestion de la sécurité et l'adaptabilité par rapport à la situation actuelle.
+  * Une machine virtuelle de test doit être mis en place afin de simuler l'hébergement externe d'un serveur Hyperplanning.
+* Une critique de la gestion des horaires de l'EPHEC doit être présentée à Céline.
+  * Il doit proposer un descriptif des processus d'intégration des horaires au sein de l'infrastructure.
+  * Les différents choix technologiques doivent être critiqués. Des alternatives doivent être recherchées et critiques à leur tour.
+  * Céline recherche enfin des pistes d'améliorations qui devront être argumentées afin de pouvoir être défendues.
 
 ## Versions successives intermédiaires
   
