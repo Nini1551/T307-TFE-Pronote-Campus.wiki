@@ -20,14 +20,14 @@ Dans le cadre de ce Travail de Fin d'Etudes, certains points ne peuvent s'appliq
 ### Application concrète de la méthodologie
   
 Je souhaite alors proposer certaines **adaptations à la méthodologie Agile** :
-- Les itérations courtes seraient alignées à mes rendez-vous académiques et s'organiseraient ainsi : 
-  - Une répartition en **sprints**, autre terme pour les itérations successives, qui serait présenter toutes les deux semaines à mon rapporteur académique. Cette étape pourrait être appelé **sprint review**.
-  - Ces sprints seraient organisés via des réunions hebdomadaires avec ma cliente se ferait ainsi : 
-    - La première semaine servira à faire un compte-rendu du sprint précédent, ce qui est appelé **sprint retrospective**, et prévoir le suivant, ce qui est appelé **sprint planning**.
-    - La seconde semaine permettra de faire un suivi de l'évolution du projet ainsi que de pouvoir faire mine de changements si nécessaires.
-    - Ce suivi pourra aussi se faire de manière plus légère via des communications courtes, quasi quotidiennes, avec la cliente. Ce genre de réunion se nomment **daily meeting**.
-- Les livrables incrémentaux ne devront pas nécessairement être des livrables purement logiciels mais pourraient aussi être des rapports intermédiaires ou des documents issus des contraintes académiques.
-- Ce Travail de Fin d'Etudes s'imbriquant à une infrastructure préexistante et lourde, il faudra sans doute faire preuve de flexibilité. Plusieurs sprints seront ainsi surement ralentis par de l'intégration ou des contraintes pour le moment inconnus qui devront passer par de l'analyse de la situation afin d'amener à une solution viable.  
+* Les itérations courtes seraient alignées à mes rendez-vous académiques et s'organiseraient ainsi : 
+  * Une répartition en **sprints**, autre terme pour les itérations successives, qui serait présenter toutes les deux semaines à mon rapporteur académique. Cette étape pourrait être appelé **sprint review**.
+  * Ces sprints seraient organisés via des réunions hebdomadaires avec ma cliente se ferait ainsi : 
+    * La première semaine servira à faire un compte-rendu du sprint précédent, ce qui est appelé **sprint retrospective**, et prévoir le suivant, ce qui est appelé **sprint planning**.
+    * La seconde semaine permettra de faire un suivi de l'évolution du projet ainsi que de pouvoir faire mine de changements si nécessaires.
+    * Ce suivi pourra aussi se faire de manière plus légère via des communications courtes, quasi quotidiennes, avec la cliente. Ce genre de réunion se nomment **daily meeting**.
+* Les livrables incrémentaux ne devront pas nécessairement être des livrables purement logiciels mais pourraient aussi être des rapports intermédiaires ou des documents issus des contraintes académiques.
+* Ce Travail de Fin d'Etudes s'imbriquant à une infrastructure préexistante et lourde, il faudra sans doute faire preuve de flexibilité. Plusieurs sprints seront ainsi surement ralentis par de l'intégration ou des contraintes pour le moment inconnus qui devront passer par de l'analyse de la situation afin d'amener à une solution viable.  
   
 Cette manière de faire s'approche de la manière de fonctionner **Scrum** qui descend directement de la méthode Agile et qui permet de s'organiser entre équipe et de  gérer un ensemble de travaux individuels en un travail commun. Ce de cette méthode que sont tirés les **sprints**, les **sprints planning**, les **daily meetings**, les **sprints review** et les **sprints retrospectives**.
 
@@ -67,8 +67,8 @@ Le **Minimum Viable Product**, ou **MVP**, représente la première itération f
   * Une fois le délai académique passé, les horairistes doivent recevoir l'ensemble des lignes du temps directement sur Hyperplanning pour l'entièreté des activités académiques de l'EPHEC.
 * Ces lignes du temps doivent pouvoir être modifiées par les professeurs. Tout changement doit se répercuter sur l'intégration administrative du module.
   * Si le professeur est encore dans le délai académique, alors il doit pouvoir modifier de lui-même ces lignes du temps tout en gardant un historique des modifications de ces lignes du temps.
- * Sinon, le professeur doit passer par son directeur de département qui devra modifier ces lignes du temps via ses accès propres.
- * Ces modifications hors-délais doivent être prises en compte par les horairistes.
+  * Sinon, le professeur doit passer par son directeur de département qui devra modifier ces lignes du temps via ses accès propres.
+  * Ces modifications hors-délais doivent être prises en compte par les horairistes.
 
 ## Versions successives intermédiaires
   
