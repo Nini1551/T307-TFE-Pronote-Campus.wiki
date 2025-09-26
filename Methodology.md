@@ -21,8 +21,8 @@ Dans le cadre de ce Travail de Fin d'Etudes, certains points ne peuvent s'appliq
   
 Je souhaite alors proposer certaines **adaptations à la méthodologie Agile** :
 * Les itérations courtes seraient alignées à mes rendez-vous académiques et s'organiseraient ainsi : 
-  * Une répartition en **sprints**, autre terme pour les itérations successives, qui serait présenter toutes les deux semaines à mon rapporteur académique. Cette étape pourrait être appelé **sprint review**.
-  * Ces sprints seraient organisés via des réunions hebdomadaires avec ma cliente se ferait ainsi : 
+  * Une répartition en **sprints**, autre terme pour les itérations successives, qui serait présenter toutes les deux semaines, le mardi, à mon rapporteur académique. Cette étape pourrait être appelé **sprint review**.
+  * Ces sprints seraient organisés via des réunions hebdomadaires, tous les mardis ou jeudis ou mardis, avec ma cliente se ferait ainsi : 
     * La première semaine servira à faire un compte-rendu du sprint précédent, ce qui est appelé **sprint retrospective**, et prévoir le suivant, ce qui est appelé **sprint planning**.
     * La seconde semaine permettra de faire un suivi de l'évolution du projet ainsi que de pouvoir faire mine de changements si nécessaires.
     * Ce suivi pourra aussi se faire de manière plus légère via des communications courtes, quasi quotidiennes, avec la cliente. Ce genre de réunion se nomment **daily meeting**.
@@ -79,7 +79,13 @@ Le **Minimum Viable Product**, ou **MVP**, représente la première itération f
 
 ## Versions successives intermédiaires
   
-Afin d'arriver à un résultat probant, il est indispensable de séparer ce Travail de Fin d'Etudes en une suite d'échéances intermédiaires. Comme convenu, la période totale de la réalisation du projet, qui s'étend jusqu'au 5 janvier 2026, va être subdivisé en **sprints** de deux semaines. 
+Afin d'arriver à un résultat probant, il est indispensable de séparer ce Travail de Fin d'Etudes en une suite d'échéances intermédiaires. Comme convenu, la période totale de la réalisation du projet, qui s'étend jusqu'au 5 janvier 2026, est subdivisée en **sprints** de deux semaines.  
+  
+Le travail étant fortement analytique, il peut être difficile de proposer des livrables récurrents. C'est pour cette raison que, en plus des livrables, certains objectifs seront des points théoriques moins cadrés.  
+  
+### Sprint 1 (30/09 - 14/10)
+
+Ce **premier sprint** se concentre sur la prise en main et la **découverte des différents outils** que ce soit pour l'**interface Web** et l'**infrastructure des données de l'EPHEC** ou le logiciel **Hyperplanning**. En même temps, il introduit aussi la question de l'**hébergement du serveur d'Hyperplanning** en se renseignant sur la solution d'**hébergement cloud externe** par **Index Éducation*.
 
 ## Outils de suivi
 
