@@ -79,7 +79,7 @@ Le **Minimum Viable Product**, ou **MVP**, représente la première itération f
 
 ## Versions successives intermédiaires
   
-[APRES REUNION 25/09]
+Afin d'arriver à un résultat probant, il est indispensable de séparer ce Travail de Fin d'Etudes en une suite d'échéances intermédiaires. Comme convenu, la période totale de la réalisation du projet, qui s'étend jusqu'au 5 janvier 2026, va être subdivisé en **sprints** de deux semaines. 
 
 ## Outils de suivi
 
