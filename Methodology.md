@@ -55,7 +55,20 @@ Pour ce faire, il faut passer par un **gestionnaire de tâches**. Il s'agit d'un
 
 ## Première itération fonctionnelle (Minimum Viable Product)
 
-[APRES REUNION 25/09]
+Le **Minimum Viable Product**, ou **MVP**, représente la première itération fonctionnelle d'un projet. Il reprend l'ensemble des besoins prioritaires de la cliente, dans ce cas-ci Céline BONOMO, et garantit l'approbation de celle-ci. Ces fonctionnalités prioritaires peuvent être corroborée avec d'autres idées ou fonctionnalités bonus. Celles-ci ne seront pas reprises dans la liste suivante : 
+  
+* Les professeurs doivent avoir accès à une interface permettant de proposer une ligne du temps pour chacune de leurs activités académiques.
+  * Les lignes du temps permettent de répartir leurs heures attribuées tout au long des semaines de la prochaine année académique.
+  * Elles permettent de séparer une activité académique en sous-activité afin de répartir d'éventuels besoins matériels spécifiques qui seront décrits via un commentaire. Ces sous-activités pourraient être des interrogations de mi-semestre ou encore des travaux pratiques en laboratoires.
+  * Certains cours se donnent en même temps à plusieurs classes de départements différents. Ce sont des **cours communs**. Ce cas doit aussi être géré via l'interface de lignes du temps.
+  * Pour pouvoir gérer en cas de champ vide, l'interface doit pouvoir proposer une ligne du temps par défaut.
+* L'ensemble des lignes du temps doit être intégré au système actuel de l'EPHEC et exporté sur Hyperplanning afin de pouvoir être utilisé par les horairistes.
+  * Le système de lignes du temps doit être intégré à l'infrastructure de l'EPHEC sans créer de disfonctionnement sur d'autres modules.
+  * Une fois le délai académique passé, les horairistes doivent recevoir l'ensemble des lignes du temps directement sur Hyperplanning pour l'entièreté des activités académiques de l'EPHEC.
+* Ces lignes du temps doivent pouvoir être modifiées par les professeurs. Tout changement doit se répercuter sur l'intégration administrative du module.
+  * Si le professeur est encore dans le délai académique, alors il doit pouvoir modifier de lui-même ces lignes du temps tout en gardant un historique des modifications de ces lignes du temps.
+ * Sinon, le professeur doit passer par son directeur de département qui devra modifier ces lignes du temps via ses accès propres.
+ * Ces modifications hors-délais doivent être prises en compte par les horairistes.
 
 ## Versions successives intermédiaires
   
