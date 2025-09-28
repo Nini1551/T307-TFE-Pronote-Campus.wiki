@@ -83,6 +83,8 @@ Afin d'arriver à un résultat probant, il est indispensable de séparer ce Trav
   
 Le travail étant fortement analytique, il peut être difficile de proposer des livrables récurrents. C'est pour cette raison que, en plus des livrables, certains objectifs seront des points théoriques moins cadrés.  
   
+La première répartition de ces itérations en **sprints** est une estimation qui se veut **optimiste**. Elle sera certainement soumise à changement et à été prévue pour. Ces changements pourront être reconnus car ils seront précédés de la date à laquelle la modification a été faite.
+  
 ### Sprint 1 (30/09 - 14/10)
 
 Ce **premier sprint** se concentre sur la prise en main et la **découverte des différents outils** que ce soit pour l'**interface Web** et l'**infrastructure des données de l'EPHEC** ou le logiciel **Hyperplanning**. En même temps, il introduit aussi la question de l'**hébergement du serveur d'Hyperplanning** en se renseignant sur la solution d'**hébergement cloud externe** par **Index Éducation*.
@@ -136,7 +138,16 @@ Ce cinquième sprint se concentre sur le **test que les fonctionnalités minimal
 
 #### Livrables attendus
 
-*
+* L'ensemble des fonctionnalités du Minimum Viable Product doit être opérationnel et justifié par une batterie de tests unitaires et tests d'intégration.
+
+### Sprint 6 (9/12 - 23/12)
+
+Ce sixième sprint se concentre sur la **finalisation du projet** et la **soumission du rapport académique**. Il est présent pour pouvoir **clôturer ce qui ne l'est pas** et justifier le **travail total réalisé tout au long du projet** via un **rapport final** qui devra être présenté en amont au **rapporteur académique**. 
+
+#### Livrables attendus
+
+* **10/12** : Soumission du titre final du projet
+* **12/12** : Envoi du rapport final au rapporteur pour relecture
 
 ## Outils de suivi
 
