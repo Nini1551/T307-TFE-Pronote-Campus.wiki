@@ -87,6 +87,57 @@ Le travail étant fortement analytique, il peut être difficile de proposer des 
 
 Ce **premier sprint** se concentre sur la prise en main et la **découverte des différents outils** que ce soit pour l'**interface Web** et l'**infrastructure des données de l'EPHEC** ou le logiciel **Hyperplanning**. En même temps, il introduit aussi la question de l'**hébergement du serveur d'Hyperplanning** en se renseignant sur la solution d'**hébergement cloud externe** par **Index Éducation*.
 
+#### Livrables attendus 
+  
+* **03/10** : Soumission du cahier des charges du projet
+* Une premiere maquette de l'interface utilisateur d'intégration des lignes du temps doit être proposée.
+* Une machine virtuelle doit proposé un serveur Hyperplanning non-configuré.
+* Un schéma de bases de données de l'intégration des lignes du temps doit être produit
+* Les processus qui amènent les lignes du temps de l'interface Web à Hyperplanning doivent être cartographiés et analysés.
+
+### Sprint 2 (14/10 - 28/10)
+
+Ce deuxième sprint se concentre sur la **mise en place de l'interface utilisateur des professeurs** et le **test de celle-ci**. En parallèle, il doit aussi amené à des plus amples recherches concernant le fonctionnement de l'**hébergement d'Hyperplanning par Index Education** et à une première version fonctionnelle du **serveur de test de cette solution**.
+
+#### Livrables attendus
+
+* En local, un professeur doit pouvoir, pour une activité académique, soumettre une ligne du temps qui répond au nombre d'heures dont il dispose pour ce cours. Il doit pouvoir répartir ces heures en sous-activités qui disposent chacune d'un champ commentaire afin qu'il puisse donner plus amples informations sur les besoins qu'il a pour cette activité.
+* Par défaut et pour chaque activité, une ligne du temps est constitué d'une sous-activité au nom de l'activité de l'année académique et d'un nombre d'heure également divisé pour chaque semaine de la période active de l'activité académique. En général, une activité académique a, dédiées pour elle seule, 2 heures sur 12 semaines par quadrimestre académique.
+* Le serveur simulant l'hébergement d'Hyperplanning doit simulés le plus possibles le comportement du serveur actuel de l'EPHEC. 
+* Tout ce qui ne fonctionne pas doit être documenté et justifié afin de pouvoir en être discuté.
+* Toujours en local, un professeur doit pouvoir modifier sa ligne du temps si, il est dans les délais académiques.
+* S'il n'est plus dans les délais académiques, un professeur ne doit plus pouvoir soumettre des modifications sur une ligne du temps. Il doit passer par son directeur de département qui lui peut encore soumettre des modifications.
+
+### Sprint 3 (28/10 - 11/11)
+
+Ce troisième sprint se concentre sur l'**intégration de la gestion des lignes du temps à l'infrastructure de l'EPHEC** et l'**envoi de ces données au format demandé par Hyperplanning**. Il doit donc démarrer par la mise en place de l'**interface utilisateur des professeurs sur la plateforme Web de l'EPHEC.**
+
+#### Livrables attendus
+
+* Sur la plateforme Web de l'EPHEC, les professeurs doivent pouvoir soumettre leurs ligne du temps.
+* Via un événement qui pourrait être planifié ou être déclenché par un administrateur technique, l'entièreté des lignes du temps des activités académiques pour l'année académique suivante doivent pouvoir être traités sur une interface utilisateur Hyperplanning.
+
+### Sprint 4 (11/11 - 25/11)
+
+Ce quatrième sprint se concentre sur l'analyse de la **situation actuelle de la gestion des horaires par l'EPHEC** et sur une **comparaison entre l'hébergement en interne d'un serveur Hyperplanning et le serveur qui en simule un hébergement externe**. Il se termine par la **soumission de l'analyse technique du projet**.
+
+#### Livrables attendus
+
+* **25/11** : Soumission de l'analyse du projet
+* La situation actuelle de gestion des horaires par l'EPHEC doit être critiqué avec des arguments vus tout au long des Sprints précédents.
+* Pour chacune des critiques, au moins une alternative ou une solution doit être proposée et, elle-même, critiquée.
+* Après la fin du sprint dédié, le serveur de simulation Hyperplanning doit être corrigé avec les remarques faites par la cliente et l'équipe technique.
+* L'analyse comparative des hébergements internes et externes d'Hyperplanning doit reprendre tous les points qui n'ont pas pu être faite sur le serveur de simulation ainsi que les atouts que ce serveur amène.
+* L'analyse comparative doit aussi reprendre un tableau comparatif des coûts en matériel pour la solution d'hébergement interne et en budget pour l'hébergement externe afin d'aboutir à une recommandation argumentée et justifiée à pouvoir défendre face à l'EPHEC.
+
+### Sprint 5 (25/11 - 9/12)
+
+Ce cinquième sprint se concentre sur le **test que les fonctionnalités minimales demandées par le client fonctionnent correctement**. Si le temps le permet, il pourrait amener à **l'introduction d'autres demandes non-prioritaires faites par la cliente** comme la **notification des horairistes lors d'une modification faite hors-délai par un directeur de département**, la mise en place d'un **environnement de test global pour l'infrastructure de l'EPHEC** ou l'**entraînement d'un modèle d'intelligence artificielle à la création de plusieurs grilles horaires en fonction des lignes du temps proposées et d'autres contraintes académiques et matérielles issues de l'EPHEC.
+
+#### Livrables attendus
+
+*
+
 ## Outils de suivi
 
 ### Gestionnaire de versions - GitHub
