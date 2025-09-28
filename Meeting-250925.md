@@ -85,10 +85,6 @@
 * Céline souhaiterait la mise en place d'un **environnement de test de l'infrastructure de l'EPHEC**. Cependant, ceci sort du cadre de ce Travail de Fin d'Etudes.
 
 ### Itérations du projet
-* S3 : interface entrée professeur + Comparation d'hébergement
-* S4 : Envoi d'un batch de données vers Hyperplanning
-* S5 : Test de la solution mise en place
-* S6 : Critique de la situation de gestion des horaires.
 
 #### Séparation en Sprint
 
