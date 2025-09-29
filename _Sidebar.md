@@ -24,7 +24,7 @@
 - **Réunions**
   - [Réunion du 18/09](Meeting-250918)
   - [Réunion du 25/09](Meeting-250925)
-  - [Réunion du 29/09](Meeting-290925)
+  - [Réunion du 29/09](Meeting-250929)
 - **Autres**
   - [Bibliographie](Bibliography)
   - [Template des réunions](Meeting-Template)
