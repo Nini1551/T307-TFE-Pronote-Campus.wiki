@@ -83,9 +83,9 @@ Afin d'arriver à un résultat probant, il est indispensable de séparer ce Trav
   
 Le travail étant fortement analytique, il peut être difficile de proposer des livrables récurrents. C'est pour cette raison qu'en plus des livrables, certains objectifs seront des points théoriques moins cadrés.  
   
-La première répartition de ces itérations en **sprints** est une estimation qui se veut **optimiste**. Elle sera certainement soumise à changement et a été prévue pour. Ces changements pourront être reconnus, car ils seront précédés de la date à laquelle la modification a été faite.
+Cette première répartition de ces itérations en **sprints** est une estimation qui se veut **optimiste**. Elle sera certainement soumise à changement et a été prévue pour. Ces changements pourront être reconnus, car ils seront précédés de la date à laquelle la modification a été faite.
   
-### Sprint 1 (30/09 - 14/10)
+### Sprint 1 (02/10 - 14/10)
 
 Ce **premier sprint** se concentre sur la prise en main et la **découverte des différents outils**, que ce soit pour l'**interface Web** et l'**infrastructure des données de l'EPHEC** ou le logiciel **Hyperplanning**. En même temps, il introduit aussi la question de l'**hébergement du serveur d'Hyperplanning** en se renseignant sur la solution d'**hébergement cloud externe** par **Index Éducation**.
 
@@ -165,7 +165,7 @@ Dans le cadre d'un Travail de Fin d'Études individuel, il est très facile d'ou
 
 ### Gestionnaire des tâches   
 
-Pour ce Travail de Fin d'Études, j'ai décidé d'utiliser **GitHub Project**. Directement issu de la suite applicative **GitHub**, ce logiciel me permet de lier mes User Stories directement à mes envois de code sur le répertoire dédié. Ces envois de code sont appelés **commits**. Il est donc plus facile de passer par cet outil, qui permet d'accéder directement à un modèle tiré de la méthodologie Kanban.
+Pour ce Travail de Fin d'Études, j'ai décidé d'utiliser **GitHub Project** comme **gestionnaire de tâches**. Directement issu de la suite applicative **GitHub**, ce logiciel me permet de lier mes User Stories directement à mes envois de code sur le répertoire dédié. Ces envois de code sont appelés **commits**. Il est donc plus facile de passer par cet outil, qui permet d'accéder directement à un modèle tiré de la méthodologie Kanban.
   
 **Lien** : [TFE - ProNote Campus](https://github.com/users/Nini1551/projects/16/views/1)
 
@@ -186,12 +186,24 @@ J'ai l'ambition de défendre ce Travail de Fin d'Études durant la session de ja
 | 25/09     | Évaluation des besoins et des livrables du projet | avec Céline BONOMO |
 | **30/09** | **Pitch des sujets** | |
 | 30/09     | Relecture du cahier des charges | avec M. GOUSENBOURGER |
+| 02/10     | Sprint planning du sprint 1 | avec Céline BONOMO |
 | **03/10** | **Soumission du cahier des charges** | |
+| 14/10     | Sprint review du sprint 1 | avec M. GOUSENBOURGER |
+| 14/10     | Sprint planning du sprint 2 | avec Céline BONOMO |
+| 28/10     | Sprint review du sprint 2 | avec M. GOUSENBOURGER |
+| 28/10     | Sprint planning du sprint 3 | avec Céline BONOMO |
+| 13/11     | Sprint planning du sprint 4 | avec Céline BONOMO |
+| 14/11     | Sprint review du sprint 3 | avec M. GOUSENBOURGER |
 | **18/11** | **Évaluation du sujet du CDC** | |
 | **25/11** | **Soumission de l'analyse** | |
+| 25/11     | Sprint review du sprint 4 | avec M. GOUSENBOURGER |
+| 25/11     | Sprint planning du sprint 5 | avec Céline BONOMO |
 | **09/12** | **Évaluation de l'analyse** | |
+| 09/12     | Sprint review du sprint 5 | avec M. GOUSENBOURGER |
+| 09/12     | Sprint planning du sprint 6 | avec Céline BONOMO |
 | **10/12** | **Soumission du titre final** | |
 | **12/12** | **Relecture du rapport par le rapporteur** | |
+| 23/12     | Sprint review du sprint 6 | avec M. GOUSENBOURGER |
 | **05/01 (11h-11h30)** | **Dépôt du rapport** | |
 | **XX/01** | **Défense à blanc** | À définir avec le rapporteur |
 | **XX/01** | **Défense finale** | Fin janvier |
