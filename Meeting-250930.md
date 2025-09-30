@@ -1,4 +1,4 @@
-# 29/09/25 : EPHEC - Louvain-la-Neuve
+# 30/09/25 : EPHEC - Louvain-la-Neuve
 ## Présence
 * GOUSENBOURGER Pierre-Yves - Rapporteur académique du projet ; Professeur à l'EPHEC
 * HUYBRECHTS Louis - Auteur du TFE
