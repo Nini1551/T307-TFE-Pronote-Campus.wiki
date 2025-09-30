@@ -24,8 +24,8 @@
 - **Réunions**
   - [Réunion du 18/09](Meeting-250918)
   - [Réunion du 25/09](Meeting-250925)
-  - [Réunion du 30/09](Meeting-250930)
   - [Pitch des sujets de TFE](Meeting-250930-Pitch-Subject)
+  - [Réunion du 01/10](Meeting-251001)
 - **Autres**
   - [Bibliographie](Bibliography)
   - [Template des réunions](Meeting-Template)
