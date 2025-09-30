@@ -1,4 +1,4 @@
-# Méthodologie : organisation du travail
+# Méthodologie : Organisation du travail
 
 ## Type de gestion de projet envisagée
 
@@ -185,7 +185,7 @@ J'ai l'ambition de défendre ce Travail de Fin d'Études durant la session de ja
 | **19/09** | **Soumission du sujet** | Fait dans les temps |
 | 25/09     | Évaluation des besoins et des livrables du projet | avec Céline BONOMO |
 | **30/09** | **Pitch des sujets** | |
-| 30/09     | Relecture du cahier des charges | avec M. GOUSENBOURGER |
+| 01/10     | Relecture du cahier des charges | avec M. GOUSENBOURGER |
 | 02/10     | Sprint planning du sprint 1 | avec Céline BONOMO |
 | **03/10** | **Soumission du cahier des charges** | |
 | 14/10     | Sprint review du sprint 1 | avec M. GOUSENBOURGER |
