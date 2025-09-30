@@ -96,14 +96,15 @@
 * Réalisation de maquettes pour les interfaces utilisateurs.
 * Recherche concernant l'offre d'Index Education d'hébergement externe chez eux.
 * Mise en place d'un **serveur sur machine virtuelle** et installation d'un Hyperplanning
+* Réalisation d'un schéma de base de données et des processus techniques issus de l'intégration des **lignes du temps**
 
 ##### Sprint 2 (14/10 - 28/10)
 
-* Réalisation d'un schéma de base de données et des processus techniques issus de l'intégration des **lignes du temps**
 * Réalisation de l'interface d'entrée des professeurs.
 * Simulation d'un serveur Hyperplanning hébergé en externe
 * Test du serveur avec une méthodologie qui s'approche de celle de l'EPHEC
 * Possibilité de modifier une ligne du temps par le professeur sur l'interface.
+* Gestion de la modification des lignes du temps, hors délai, par les **directeurs de département**
 
 ##### Sprint 3 (28/10 - 11/11)
 
@@ -116,11 +117,9 @@
 * Etude critique de la gestion des horaires par l'EPHEC
 * Proposition d'autres solutions possibles.
 * **25/11** - Soumission de l'analyse
-* Gestion de la modification des lignes du temps, hors délai, par les **directeurs de département**
 
 ##### Sprint 5 (25/11 - 09/12)
 
-* Notification des modifications hors-délai aux **horairistes**
 * Mise en place d'une environnement de test
 
 #### Minimum Viable Product
