@@ -27,7 +27,7 @@
 ### Stratégies de validation
 
 * L'**interface des professeurs** devront être couverts par des **tests unitaires**.
-* L'intégration de l'outil devra être testé via des **tests d'intégration**.
+* L'**intégration de l'outil** devra être testé via des **tests d'intégration**.
 * Pour plus de précision devront-être posées à Céline.
 
 
