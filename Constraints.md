@@ -18,6 +18,9 @@ L'EPHEC peut mettre à disposition des **serveurs**, sous forme de **machines vi
 
 ## Contraintes organisationnelles
 
+Le projet doit répondre à des contraintes organisationnelles principalement liées au **calendrier académique**. Les **horairistes** doivent, à l'issu d'une certaine date, recevoir l'entièreté des données nécessaires à la création des **horaires** pour l'**année académique** suivante : le **plan des salles** de chaque implantation de l'EPHEC, la **grille horaire académique** et le **cadre académique** qui reprend l'entièreté des **activités académiques**, les **professeurs** responsables et les **groupes classes**. Toute modification faite **hors-délais** doit être exceptionnelle et notifiée directement aux horairistes afin de pouvoir régler l'erreur au plus vite sans problèmes ultérieurs.  
+  
+En parallèle, des **réunions hebdomadaires** sont organisées avec la **cliente**, Céline BONOMO, afin de pouvoir garantir un avancement du projet. Une réunion est aussi organisée, cette fois **toutes les deux semaines**, avec mon **rapporteur**, Pierre-Yves GOUSENBOURGER, afin de convenir à la bonne mise en place académique du Travail de Fin d'Etudes.
 
 ## Contraintes légales et réglementaires
 
