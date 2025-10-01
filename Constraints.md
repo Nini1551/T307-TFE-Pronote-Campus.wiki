@@ -24,4 +24,4 @@ En parallèle, des **réunions hebdomadaires** sont organisées avec la **client
 
 ## Contraintes légales et réglementaires
 
-
+Le projet est soumis au cadre légal du **Règlement Général sur la Protection des Données**, ou **RGPD**. 
