@@ -28,6 +28,6 @@ Le projet est soumis au cadre légal du **Règlement Général sur la Protection
   
 Pour ce qui est des utilisateurs, s'agissant de membre du personnel de l'EPHEC, ils sont tous responsables face à une **clause de confidentialité** et de **non-divulgation** des données sensibles. De plus, Céline en effectue systématiquement un rappel informel lors de l'entrée en fonction des nouveaux membres. Etant toujours lié à leur contrat de travail, les membres du personnel ont certifié avoir pris connaissance de plusieurs document lié aux bonnes moeurs au sein de l'entreprise et de l'enseignement supérieur : 
 * le **Réglement des études et des examens**
-* le projet pédagogique, social et culturel des Ecoles du Pouvoir Organisateur
-* le Réglement du travail
-* le document du SEGEC "Mission de l'école chrétienne"
+* le **projet pédagogique, social et culturel des Ecoles du Pouvoir Organisateur**
+* le **Réglement du travail**
+* le document du **SEGEC "Mission de l'école chrétienne"**
