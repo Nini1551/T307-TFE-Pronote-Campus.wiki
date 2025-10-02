@@ -35,3 +35,5 @@ Ce Travail de Fin d'Études vise à aider l'équipe de développement de l'EPHEC
 4. Réaliser une analyse comparative de l’hébergement interne, par l'EPHEC, ou externe, par Index Education, du serveur d'Hyperplanning. Cette comparaison devra présenter les avantages et inconvénients des deux possibilités, leurs coûts en ressources, que ce soit en temps ou en matériel, leurs processus de sécurité et la compatibilité de l'hébergement externe avec l'utilisation actuelle d'Hyperplanning au sein de l'EPHEC. Une telle analyse doit être corroborée par le test de l'hébergement externe d'Hyperplanning en y mettant en place une infrastructure de test proche de celle hébergée en interne par l'EPHEC.  
   
 5. Critiquer la solution actuelle de la gestion administrative des horaires par l'EPHEC. Cette étude a pour but d'analyser les qualités et les défauts de l'infrastructure actuelle afin de pouvoir, à terme, proposer des pistes d'amélioration et de réflexion pour le système global.  
+  
+<img width="828" height="356" alt="Première maquette de ligne du temps" src="https://github.com/user-attachments/assets/4d425fd9-b23c-4d76-938b-de92daabe129" />
