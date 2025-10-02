@@ -18,9 +18,9 @@
     - [Contraintes légales et réglementaires](Constraints#contraintes-légales-et-réglementaires)
   - [Méthodologie : organisation du travail](Methodology)
     - [Type de gestion de projet envisagée](Methodology#type-de-gestion-de-projet-envisagée)
-    - [Versions successives intermédiaires](Methodology#versions-successives-intermédiaires)
     - [Outils de suivi](Methodology#outils-de-suivi)
   - [Planification et Mise en route](Planning)
+    - [Versions successives intermédiaires](Planning#versions-successives-intermédiaires)
     - [Planning récapitulatif du Travail de Fin d'Études](Planning#planning-récapitulatif-du-travail-de-fin-détudes)
 - **Réunions**
   - [Réunion du 18/09](Meeting-250918)
@@ -30,5 +30,6 @@
   - [Réunion du 02/10](Meeting-251002)
 - **Autres**
   - [Bibliographie](Bibliography)
+  - [Description des Sprints](Sprints)
   - [Template des réunions](Meeting-Template)
   - [Liens utiles](Useful-Links)
