@@ -31,7 +31,7 @@ Je souhaite alors proposer certaines **adaptations à la méthodologie Agile** :
   
 Cette manière de faire s'approche de la manière de fonctionner **Scrum**, qui descend directement de la méthode Agile et qui permet de s'organiser entre équipes et de gérer un ensemble de travaux individuels en un travail commun. C'est de cette méthode que sont tirés les **sprints**, les **sprint planning**, les **daily meetings**, les **sprint reviews** et les **sprint retrospectives**.
 
-<img width="596" height="551" alt="Organisation d'un sprint" src="https://wac-cdn.atlassian.com/dam/jcr:14abbbfb-5870-4c24-8b26-c5a56b25de59/scrum_process_atlassian.svg?cdnVersion=2987" />  
+<img width="806" height="692" alt="Schéma de l'organisation des réunions" src="https://github.com/user-attachments/assets/ef73234d-bd2d-450a-b865-53f8297b3910" />
 
 ### Présentation de la méthodologie de gestion de tâches
 
