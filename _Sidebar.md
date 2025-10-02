@@ -20,7 +20,8 @@
     - [Type de gestion de projet envisagée](Methodology#type-de-gestion-de-projet-envisagée)
     - [Versions successives intermédiaires](Methodology#versions-successives-intermédiaires)
     - [Outils de suivi](Methodology#outils-de-suivi)
-    - [Planning récapitulatif du Travail de Fin d'Études](Methodology#planning-récapitulatif-du-travail-de-fin-détudes)
+  - [Planification et Mise en route](Planning)
+    - [Planning récapitulatif du Travail de Fin d'Études](Planning#planning-récapitulatif-du-travail-de-fin-détudes)
 - **Réunions**
   - [Réunion du 18/09](Meeting-250918)
   - [Réunion du 25/09](Meeting-250925)
