@@ -9,7 +9,7 @@
 
 ## Compte-Rendu
 
-# Général
+### Général
 
 - Un **glossaire** peut être intéressant pour le rapport à terme mais n'est pas prioritaire. Cette une réfléxion à se poser au niveau de l'analyse et du rapport final.
 - Le **schéma de infrastructure** et la **maquette de l'interface professeur** tous deux réalisés pour le pitch des sujets doivent être présents dans le cahier des charges.
