@@ -2,9 +2,9 @@
 
 ## Présentation du client
 
-La cliente de ce projet est **Céline BONOMO**, Business analyst pour l'EPHEC. Dans le cadre de ce **Travail de Fin d'Études**, elle représente l'EPHEC et joue l'intermédiaire principale avec les utilisateurs finaux. De par sa position dans l'entreprise, Mme BONOMO possède une grande connaissance technique et historique du fonctionnement de l'infrastructure et de la méthodologie de développement de l'institution.  
-  
-L'objectif de Mme BONOMO au sein de ce projet est d'automatiser au mieux certains procédés tout en responsabilisant les utilisateurs afin de libérer du temps à l'équipe de développement. Dans la situation actuelle, celle-ci a tendance à devoir intégrer et corriger elle-même certaines données au sein de StiNet, ce qui représente une perte de temps considérable sur le long terme.
+Dans le cadre de ce Travail de Fin d'Etudes, le client est une entreprise ASBL : l'**EPHEC**, ou **École Pratique des Hautes Études Commerciales**. Il s'agit d'une institution d'enseignement supérieur francophone qui comprend une Haute École, une École Supérieure d'Enseignement pour Adultes et une École de Formation Continue. la personne responsable pour le suivi de ce projet est **Céline BONOMO**, Business analyst pour l'EPHEC, qui sera ici considéré comme la **cliente** du projet. 
+
+Mme BONOMO joue l'intermédiaire principale avec les utilisateurs finaux. De par sa position dans l'entreprise, Mme BONOMO possède une grande connaissance technique et historique du fonctionnement de l'infrastructure et de la méthodologie de développement de l'institution. Son objectif au sein de ce projet est d'automatiser au mieux certains procédés tout en responsabilisant les utilisateurs afin de libérer du temps à l'équipe de développement. Dans la situation actuelle, celle-ci a tendance à devoir intégrer et corriger elle-même certaines données au sein de StiNet, ce qui représente une perte de temps considérable sur le long terme.
 
 ## Utilisateurs principaux du projet
 
@@ -25,3 +25,11 @@ Un **horairiste** est un membre de l'équipe administrative de l'EPHEC qui a la 
 ### Administrateurs techniques
 
 Les **administrateurs techniques** comprennent toutes les personnes ayant les droits administrateurs au sein de l'infrastructure de l'EPHEC et, plus précisément, la gestion des horaires. Leur rôle est de développer, corriger et maintenir les différents outils de l'institution. De par leur position dans l'EPHEC, ils ont une importante connaissance technique de l'ensemble de la gestion informatique de l'infrastructure. Il est important que les administrateurs puissent avoir une vue sur la gestion des **lignes du temps** au sein de l'infrastructure administrative en cas de problème.
+
+## Utilisateurs indirects du projet
+
+Certains utilisateurs ne sont pas directement impactés par les objectifs de ce Travail de Fin d'Etudes mais plutôt par les conséquences de ceux-ci. Il peut-être pertinent de les inclure dans une réflexion globale mais, dans les faits, ces utilisateurs ne le seront pas directement au sein de ce projet.
+
+### Etudiants
+
+Il pourrait être étonnant qu'un projet qui amène à la génération des horaires d'une institution d'enseignement n'inclut pas les **étudiants**. Néanmoins, le sujet est inclus dans la gestion administrative de l'EPHEC et concerne plutôt son personnel. Ainsi, les étudiants ne seront jamais les utilisateurs finaux, ni de l'interface de gestion des lignes du temps, ni de celles-ci au sein d'Hyperplanning. 
