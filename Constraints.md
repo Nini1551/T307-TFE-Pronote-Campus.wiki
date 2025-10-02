@@ -26,7 +26,7 @@ En parallèle, des **réunions hebdomadaires** sont organisées avec la **client
 
 Le projet est soumis au cadre légal du **Règlement Général sur la Protection des Données**, ou **RGPD**. Il s'agit du texte réglementaire européen qui harmonise les règles de traitement des données à caractère personnel dans toute l’Union européenne. Entre autres, l'usage de celles-ci doit être cantonné au minimum nécessaire, doit pouvoir être tracer et doit pouvoir être entièrement supprimer sur demande de l'utilisateur.  
   
-Pour ce qui est des utilisateurs, s'agissant de membre du personnel de l'EPHEC, ils sont tous responsables face à une **clause de confidentialité** et de **non-divulgation** des données sensibles. De plus, Céline en effectue systématiquement un rappel informel lors de l'entrée en fonction des nouveaux membres. Etant toujours lié à leur contrat de travail, les membres du personnel ont certifié avoir pris connaissance de plusieurs document lié aux bonnes moeurs au sein de l'entreprise et de l'enseignement supérieur : 
+Pour ce qui est des utilisateurs, s'agissant de membre du personnel de l'EPHEC, ils sont tous responsables face à une **clause de confidentialité** et de **non-divulgation** des données sensibles. De plus, Mme BONOMO en effectue systématiquement un rappel informel lors de l'entrée en fonction des nouveaux membres. Etant toujours lié à leur contrat de travail, les membres du personnel ont certifié avoir pris connaissance de plusieurs document lié aux bonnes moeurs au sein de l'entreprise et de l'enseignement supérieur : 
 * le **Réglement des études et des examens**
 * le **projet pédagogique, social et culturel des Ecoles du Pouvoir Organisateur**
 * le **Réglement du travail**
