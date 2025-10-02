@@ -38,7 +38,7 @@ Cette manière de faire s'approche de la manière de fonctionner **Scrum**, qui 
 Afin de préparer au mieux la définition des différentes fonctionnalités de ce projet, il sera utilisé ici la méthode, issue de la méthodologie dite **Agile**, vue au sein du bachelier en Technologies de l'informatique : **Kanban**. De cette manière, chaque besoin de la cliente sera traduit en **Epic Story**. Ces Epics sont des thèmes globaux de fonctionnalités qui permettent de rassembler les **User Stories**. Celles-ci, aussi abrégées en **US**, sont une représentation de chaque fonctionnalité du projet et sont nommées via le format très spécifique suivant : 
 * *En tant que [**rôle**], je souhaite [**action**] afin de [**objectif**]*.  
   
-Pour faciliter le plus possible ma communication avec la cliente, Céline, ainsi que le développement du projet, chaque US sera corroborée par plusieurs paramètres : 
+Pour faciliter le plus possible ma communication avec la cliente, Mme BONOMO, ainsi que le développement du projet, chaque US sera corroborée par plusieurs paramètres : 
 * l'**Epic** à laquelle l'US appartient ;
 * les **critères d'acceptation** qui définissent les caractéristiques minimales de validation de l'US ;
 * les **cas d'utilisation** qui donnent un exemple concret d'application de la fonctionnalité ;
@@ -69,13 +69,13 @@ Le **Minimum Viable Product**, ou **MVP**, représente la première itération f
   * S'il est encore dans les délais académiques, le professeur doit pouvoir modifier lui-même ces lignes du temps, tout en gardant un historique des modifications de ces lignes du temps.
   * Sinon, le professeur doit passer par son directeur de département, qui devra modifier ces lignes du temps via ses accès propres.
   * Ces modifications hors délais doivent être prises en compte par les horairistes.
-* Une étude comparative des solutions d'hébergement du serveur Hyperplanning doit être proposée à Céline. La comparaison doit être faite entre la solution actuelle d'hébergement interne, par l'EPHEC, et l'hébergement externe, par Index Éducation.
+* Une étude comparative des solutions d'hébergement du serveur Hyperplanning doit être proposée à Mme BONOMO. La comparaison doit être faite entre la solution actuelle d'hébergement interne, par l'EPHEC, et l'hébergement externe, par Index Éducation.
   * L'étude doit comparer les différentes solutions par leurs coûts respectifs au niveau budgétaire et matériel, leur gestion de la sécurité et l'adaptabilité par rapport à la situation actuelle.
   * Une machine virtuelle de test doit être mise en place afin de simuler l'hébergement externe d'un serveur Hyperplanning.
-* Une critique de la gestion des horaires de l'EPHEC doit être présentée à Céline.
+* Une critique de la gestion des horaires de l'EPHEC doit être présentée à Mme BONOMO.
   * Elle doit proposer un descriptif des processus d'intégration des horaires au sein de l'infrastructure.
   * Les différents choix technologiques doivent être critiqués. Des alternatives doivent être recherchées et critiquées à leur tour.
-  * Céline recherche enfin des pistes d'amélioration qui devront être argumentées afin de pouvoir être défendues.
+  * Mme BONOMO recherche enfin des pistes d'amélioration qui devront être argumentées afin de pouvoir être défendues.
 
 ## Versions successives intermédiaires
   
