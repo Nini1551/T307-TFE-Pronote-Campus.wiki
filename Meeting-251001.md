@@ -9,36 +9,30 @@
 
 ## Compte-Rendu
 
-- Glossaire si mot compliqué ou non-initié (> 10 termes) A voir si nécessaire.
-- Ajoutez certaines images : maquette de ligne du temps; schéma de l'infrastructure
-- Mme BONOMO != Céline
+# Général
 
-### Contexte
+- Un **glossaire** peut être intéressant pour le rapport à terme mais n'est pas prioritaire. Cette une réfléxion à se poser au niveau de l'analyse et du rapport final.
+- Le **schéma de infrastructure** et la **maquette de l'interface professeur** tous deux réalisés pour le pitch des sujets doivent être présents dans le cahier des charges.
+- Préférons **Mme BONOMO** à **Céline**
 
 ### Utilisateurs
-- Présenter l'EPHEC
-- Etudiants comme utilisateurs bénéficiaire : "L'on pourrait s'étonner que ... néanmoins ..."
+- L'**EPHEC** est le **client** et doit être présenté
+- Une catégorie d'**utilisateurs indirects** doit être ajoutés sur le long terme : Où sont les **étudiants** ?
 
 ### Fonctionnalités
-- Etablir les criteres sur les EPICs
-- Diagramme de Gantt
-- Pas de User Stories
+- Pour chaque **Epic**, il faut lui assigner des **critères d'acceptation**, une **priorité** et une **estimation de temps**.
+- Les **US** font parties de l'analyse, pas du cahier des charges.
 
 ### Contraintes
-- Pas de budget alloué
-- calendrier académique ==> contrainte technique
-- Réglement dans bibliographie
+- Il n'y a pas de budget spécifique alloué au projet.
+- Le calendrier académique de réalisation des horaires est une contrainte technique, pas organisationnelle.
+- Les règlements doivent être retrouvés dans la bibliographie.
 
 ### Méthodologie
-- schéma de l'orga SCRUM
-- MVP ==> Fonctionnalités (Plan)
-- itérations + planning ==> Plannification
-- Pas de livrable
-- Pas de sprint ==> Grantt project
-- Sprint 1 ==> pipeline Ci/CD + prépa infrastructure + prépa semi-environnement
-- Sprint 2 ==> prototype
-- Sprint 2 ==> Etre moins vague
-- Sprint 3 ==> 
-- Sprint 5 ==> "test" pas correct comme terme
+- Un schéma pré-fait de Scrum n'est pas intéressant. Il faut mieux réalisé un **schéma personnalisé**
+- La présentation du **MVP** doit être transféré vers la partie **Fonctionnalités**
+- Le suivi des **itérations** et la présentation d'un **planning** doivent avoir leur propre chapitre.
+- La présentation des sprints est précoce. Il faut mieux présenter un diagramme de **Gantt**.
+- Il faut prévoir la configuration d'une **pipeline CI/CD**.
 
 
