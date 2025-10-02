@@ -36,7 +36,7 @@ En tant que professeur, je souhaite disposer d'une interface qui me permette de 
   
 J'estime cette Epic à **80** heures de travail.  
   
-### Critères d'acceptation
+#### Critères d'acceptation
 * Les professeurs doivent pouvoir valider, pour chacune de leurs activités académiques, une ligne du temps.
 * Une ligne du temps doit signaler quelle activité académique elle définit et le nombre d'heures à répartir.
 * Une ligne du temps doit par défaut avoir une sous-activité du même nom que l'activité et avoir toutes ses heures réparties de le plus équitablement possible.
@@ -54,7 +54,7 @@ En tant qu'horairiste, je souhaite recevoir l'ensemble des lignes du temps de l'
   
 J'estime cette Epic à +-**165** heures de travail.  
   
-### Critères d'acceptation
+#### Critères d'acceptation
 * Le système de lignes du temps doit être intégré à l'infrastructure de l'EPHEC sans créer de dysfonctionnement sur d'autres modules.
 * Une fois le délai académique passé, les horairistes doivent recevoir l'ensemble des lignes du temps directement sur Hyperplanning pour l'entièreté des activités académiques de l'EPHEC.
 
@@ -64,7 +64,7 @@ En tant que professeur, je souhaite, en cas d'erreur ou de changements imprévus
   
 J'estime cette Epic à **40** heures de travail.  
   
-### Critères d'acceptation
+#### Critères d'acceptation
 * S'il est encore dans les délais académiques, le professeur doit pouvoir modifier lui-même ses lignes du temps.
 * Les différentes lignes du temps d'une même activité académiques doivent être sauvegardées.
 * S'il n'est plus dans les temps, le professeur doit passer par son directeur de département pour procéder aux modifications.
@@ -76,7 +76,7 @@ En tant qu'administrateur technique, je souhaite recevoir une étude comparative
   
 J'estime cette Epic à **55** heures de travail.  
   
-### Critères d'acceptation
+#### Critères d'acceptation
 * L'étude doit comparer les différentes solutions par différents critères :
   * leurs coûts respectifs que ce soit en budget ou en matériel
   * La sécurité 
@@ -89,7 +89,7 @@ En tant qu'administrateur technique, je souhaite recevoir une analyse critique d
   
 J'estime cette Epic à **60** heures de travail.  
   
-### Critères d'acceptation
+#### Critères d'acceptation
 * L'analyse critique doit proposer un descriptif des processus d'intégration des horaires au sein de l'infrastructure.
 * Les différents choix technologiques doivent être critiqués. Des alternatives doivent être recherchées. Ces alternatives doivent aussi être critiquées.
 * Une analyse des perspectives d'avenir doit être présentée à Mme BONOMO dans l'objectif de pouvoir défendre un projet de remise à niveau de l'infrastructure.
