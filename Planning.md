@@ -2,7 +2,37 @@
 
 ## Versions successives intermédiaires
 
-<img width="1376" height="298" alt="Diagramme de Gantt du projet" src="https://github.com/user-attachments/assets/3ea16252-8fcb-473e-9dba-7c8d7d69da3b" />
+Afin d’assurer un suivi clair de ce Travail de Fin d'Etudes et de pouvoir progressivement en valider les résultats avec Mme BONOMO, différents livrables seront produits tout au long de ce projet. Ces livrables sont directement liés aux Epic Stories préalablement définies. Pour en faciliter la visualisation temporelle, la répartition des Epics dans le temps est proposé via un **diagramme de Grantt**. Celui-ci permet d'afficher les chevauchements possibles entre les différents livrables proposés. Une telle représentation facilite ainsi la communication avec la cliente et le rapporteur académique.
+
+<img width="1419" height="338" alt="Diagramme de Grant du projet" src="https://github.com/user-attachments/assets/b6673256-04ba-4c96-bd26-5fb9c60fe0e6" />
+
+## Calendrier académique
+* **30/09** : Pitch des sujets
+* **03/10** : Soumission du cahier des charges
+* **25/11** : Soumission de l'analyse du projet
+* **05/01** : Dépôt du rapport final
+
+## Epic 1 – Encodage des lignes du temps
+* **Sprint 1** : Maquette de l'interface de gestion des lignes du temps par les professeurs
+* **Sprint 1** : Schéma de base de données du composant des lignes du temps
+* **Sprint 1** : Mise en place d'une pipeline CI/CD vers le système DevOps de l'EPHEC
+* **Sprint 2** : Prototype fonctionnel de l'encodage des lignes du temps
+* **Sprint 2** : Documentation d'utilisation du composant en direction des professeurs
+
+## Epic 2 – Intégration technique à l’infrastructure actuelle de l'EPHEC
+* **Sprint 1** : Diagramme des processus de l'intégration du composant de lignes du temps à l'infrastructure de l'EPHEC
+* **Sprint 3** : Démonstration de l'intégration d'un lot de lignes du temps vers Hyperplanning
+* **Sprint 3** : Rapport d’évaluation des tests d’intégration des lignes du temps dans l'infrastructure
+
+## Epic 3 – Modification et suivi des lignes du temps
+* **Sprint 2** : Démonstration de la modification en délai des lignes du temps par les professeurs responsables
+* **Sprint 4** : Démonstration de l'intégration hors-délai d'un lot de lignes de temps vers Hyperplanning
+
+## Epic 4 – Analyse comparative des modes d’hébergement d’Hyperplanning
+* **Sprint 1** : Préparation d'un serveur Hyperplanning sur une machine virtuelle de l'EPHEC
+*
+
+## Epic 5 – Étude critique de la situation actuelle
 
 ## Planning récapitulatif du Travail de Fin d'Études
 
