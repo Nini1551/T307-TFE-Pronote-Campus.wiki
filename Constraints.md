@@ -14,8 +14,7 @@ L’EPHEC connaît évidemment déjà une **architecture informatique préexista
 * un **web service** qui dupliquent les horaires vers une table **Outlook Calendar**, toujours dans un but de cohérence avec l'utilisation de la suite Outlook au sein de l'EPHEC. 
 * un système de **génération de fichier Excel**, au format **.xlsx**, qui fait office de système de **monitoring** aux différentes informations personnelles disponible sur **StiNet**  
   
-<img width="1103" height="392" alt="Schéma vulgarisé de l'infrastructure de l'EPHEC" src="https://github.com/user-attachments/assets/0fb14350-ac76-47e8-bfb1-4d5e46daa4e6" />
-
+<img width="1100" height="370" alt="Schéma vulgarisé de l'infrastructure de l'EPHEC" src="https://github.com/user-attachments/assets/c2761932-47e2-4919-849d-36b22806d3f0" />
 
 L'EPHEC peut mettre à disposition des **serveurs**, sous forme de **machines virtuelles**, si nécessaire afin de tester des comportements spécifiques. Il n'y a pas de **budget** spécialement alloué à ce projet. Cependant, un autre budget pourrait être étendue dans l'acquisition de **licences de logiciels tiers** si leur usage et leur prix sont argumentés, justifiés et validés.
 
