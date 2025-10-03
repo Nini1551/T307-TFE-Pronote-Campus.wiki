@@ -2,6 +2,8 @@
 
 ## Versions successives intermédiaires
 
+<img width="1376" height="298" alt="Diagramme de Gantt du projet" src="https://github.com/user-attachments/assets/3ea16252-8fcb-473e-9dba-7c8d7d69da3b" />
+
 ## Planning récapitulatif du Travail de Fin d'Études
 
 J'ai l'ambition de défendre ce Travail de Fin d'Études durant la session de janvier. Seront dès lors reprises dans ce tableau récapitulatif les échéances académiques, dont le calendrier est placé ci-joint, ainsi que les différentes échéances convenues avec la cliente du projet ou le rapporteur, et les différentes réunions et moments importants qui ont pu avoir lieu. Ce planning sera tenu à jour et corroboré au fur et à mesure de l'avancement du projet.  
