@@ -10,7 +10,7 @@ L’EPHEC connaît évidemment déjà une **architecture informatique préexista
 * un serveur **Windows Azure** qui gère aussi le **système administratif** et permet un suivi cohérent avec la suite Outlook communément utilisé au sein de l'EPHEC.
 * une **base de données intermédiaire** qui permet la **synchronisation** entre **StiNet** et le serveur **Azure**. Il s'agit d'un outil propriétaire de l'EPHEC.
 * un serveur **Hyperplanning**, édité par **Index Education** qui est utilisé par les **horairistes** de l'EPHEC pour concevoir et géré les **horaires de l'année académique suivante. L'EPHEC héberge ce serveur en **interne** et l'a séparé en **trois applications** différées : une pour l'**année actuelle**, une pour l'**année précédente**, une de **test**.
-* un machine virtuelle qui sert à **garantir une connexion administrateur sécurisé au serveur Hyperplanning**.
+* une machine virtuelle qui sert à **garantir une connexion administrateur sécurisé au serveur Hyperplanning**.
 * un **web service** qui dupliquent les horaires vers une table **Outlook Calendar**, toujours dans un but de cohérence avec l'utilisation de la suite Outlook au sein de l'EPHEC. 
 * un système de **génération de fichier Excel**, au format **.xlsx**, qui fait office de système de **monitoring** aux différentes informations personnelles disponible sur **StiNet**  
   
