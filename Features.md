@@ -28,7 +28,7 @@ Le **Minimum Viable Product**, ou **MVP**, représente la première itération f
 
 ## Epic Stories du projet
 
-Chaque objectif du projet est traduit ici en **Epic Stories** numérotées. Ces Epics sont classées par **priorité** décroissante et sont affublés d'une **estimation** en heures de travail et de **critères d'acceptation**. Un Travail de Fin d'Etudes dans le Bachelier en Technologies de l'Informatique vaut 16 crédits ECTS. L'EPHEC estimant un crédit ECTS à 25 heures de travail, il y a donc 400 heures à répartir sur les différentes Epic Stories.
+Chaque objectif du projet est traduit ici en **Epic Stories** numérotées. Ces Epics sont classées par **priorité** décroissante et sont affublées d'une **estimation** en heures de travail et de **critères d'acceptation**. Un Travail de Fin d'Études dans le Bachelier en Technologies de l'Informatique vaut 16 crédits ECTS. L'EPHEC estimant un crédit ECTS à 25 heures de travail, il y a donc 400 heures à répartir sur les différentes Epic Stories.
 
 ### Epic 1 – Encodage des lignes du temps
   
@@ -39,20 +39,20 @@ J'estime cette Epic à **80** heures de travail.
 #### Critères d'acceptation
 * Les professeurs doivent pouvoir valider, pour chacune de leurs activités académiques, une ligne du temps.
 * Une ligne du temps doit signaler quelle activité académique elle définit et le nombre d'heures à répartir.
-* Une ligne du temps doit par défaut avoir une sous-activité du même nom que l'activité et avoir toutes ses heures réparties de le plus équitablement possible.
+* Une ligne du temps doit, par défaut, avoir une sous-activité du même nom que l'activité et avoir toutes ses heures réparties le plus équitablement possible.
 * Pour être valide, une ligne du temps doit avoir : 
-  * au moins une sous-activité.
+  * au moins une sous-activité ;
   * l’entièreté des heures attribuées à l'activité académique.
 * Les sous-activités d'une ligne du temps peuvent être ajoutées et supprimées.
 * Par défaut, une sous-activité nouvellement créée a toutes ses semaines évaluées à 0 heure.
-* Une sous activité permet de récupérer ses besoins matériels via un moyen dédié.
+* Une sous-activité permet de renseigner ses besoins matériels via un moyen dédié.
 * Certaines activités académiques se donnent en même temps à plusieurs classes de départements différents. Elles sont dites **communes**. Ce cas doit aussi être géré via l'interface de lignes du temps.
 
 ### Epic 2 – Intégration technique à l’infrastructure actuelle de l'EPHEC
   
 En tant qu'horairiste, je souhaite recevoir l'ensemble des lignes du temps de l'année académique suivante, c’est-à-dire l'ensemble des lignes du temps des professeurs, au sein de l'outil Hyperplanning afin de pouvoir concevoir plus facilement les horaires de l'année académique suivante.  
   
-J'estime cette Epic à +-**165** heures de travail.  
+J'estime cette Epic à **±165** heures de travail.  
   
 #### Critères d'acceptation
 * Le système de lignes du temps doit être intégré à l'infrastructure de l'EPHEC sans créer de dysfonctionnement sur d'autres modules.
@@ -66,22 +66,22 @@ J'estime cette Epic à **40** heures de travail.
   
 #### Critères d'acceptation
 * S'il est encore dans les délais académiques, le professeur doit pouvoir modifier lui-même ses lignes du temps.
-* Les différentes lignes du temps d'une même activité académiques doivent être sauvegardées.
+* Les différentes lignes du temps d'une même activité académique doivent être sauvegardées.
 * S'il n'est plus dans les temps, le professeur doit passer par son directeur de département pour procéder aux modifications.
-* Les modifications hors délais doivent être prise en compte par les horairistes
+* Les modifications hors délais doivent être prises en compte par les horairistes.
 
 ### Epic 4 – Analyse comparative des modes d’hébergement d’Hyperplanning
   
-En tant qu'administrateur technique, je souhaite recevoir une étude comparative pour l'hébergement du serveur d'Hyperplanning entre la situation actuelle, l'hébergement interne du serveur, par l'EPHEC et l'hébergement externe par Index Education, l'éditeur de l'outil, afin de pouvoir défendre une position en termes de coût en ressources, de sécurité et de compatibilité avec la situation actuelle dans le cadre d’un éventuel changement.  
+En tant qu'administrateur technique, je souhaite recevoir une étude comparative pour l'hébergement du serveur d'Hyperplanning entre la situation actuelle (hébergement interne du serveur par l'EPHEC) et l'hébergement externe par Index Education, l'éditeur de l'outil, afin de pouvoir défendre une position en termes de coût en ressources, de sécurité et de compatibilité avec la situation actuelle dans le cadre d’un éventuel changement.  
   
 J'estime cette Epic à **55** heures de travail.  
   
 #### Critères d'acceptation
-* L'étude doit comparer les différentes solutions par différents critères :
-  * leurs coûts respectifs que ce soit en budget ou en matériel
-  * La sécurité 
+* L'étude doit comparer les différentes solutions selon différents critères :
+  * leurs coûts respectifs, que ce soit en budget ou en matériel ;
+  * la sécurité ;
   * l'adaptabilité par rapport à la situation actuelle.
-* Une machine virtuelle de test doit être mise en place afin d'héberger un environnement de test de l'année actuelle de l'EPHEC pour Hyperplanning.
+* Une machine virtuelle de test doit être mise en place afin d'héberger un environnement de test de l'année académique actuelle de l'EPHEC pour Hyperplanning.
 
 ### Epic 5 – Étude critique de la situation actuelle
 
@@ -91,5 +91,6 @@ J'estime cette Epic à **60** heures de travail.
   
 #### Critères d'acceptation
 * L'analyse critique doit proposer un descriptif des processus d'intégration des horaires au sein de l'infrastructure.
-* Les différents choix technologiques doivent être critiqués. Des alternatives doivent être recherchées. Ces alternatives doivent aussi être critiquées.
+* Les différents choix technologiques doivent être critiqués. Des alternatives doivent être recherchées, puis elles-mêmes critiquées.
 * Une analyse des perspectives d'avenir doit être présentée à Mme BONOMO dans l'objectif de pouvoir défendre un projet de remise à niveau de l'infrastructure.
+
