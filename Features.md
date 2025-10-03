@@ -52,7 +52,7 @@ J'estime cette Epic à **80** heures de travail.
   
 En tant qu'horairiste, je souhaite recevoir l'ensemble des lignes du temps de l'année académique suivante, c’est-à-dire l'ensemble des lignes du temps des professeurs, au sein de l'outil Hyperplanning afin de pouvoir concevoir plus facilement les horaires de l'année académique suivante.  
   
-J'estime cette Epic à **±165** heures de travail.  
+J'estime cette Epic à **165** heures de travail.  
   
 #### Critères d'acceptation
 * Le système de lignes du temps doit être intégré à l'infrastructure de l'EPHEC sans créer de dysfonctionnement sur d'autres modules.
