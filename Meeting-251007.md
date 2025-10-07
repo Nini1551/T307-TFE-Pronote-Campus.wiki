@@ -1,7 +1,7 @@
-# 02/10/25 : EPHEC - Woluwe
+# 07/10/25 : EPHEC - Louvain-la-Neuve - Salle des professeurs
 ## Présence
 * BONOMO Céline - Cliente du TFE ; Business Analyst de l'EPHEC
-* GILLET Véronique - Vice-Directrice de la Haute Ecole de l'EPHEC
+* GOUSENBOURGER Pierre-Yves - Rapporteur académique du projet ; Professeur à l'EPHEC
 * HUYBRECHTS Louis - Auteur du TFE
 
 ## Questions préparatoires
