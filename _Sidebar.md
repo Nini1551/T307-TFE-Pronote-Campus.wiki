@@ -28,6 +28,7 @@
   - [Pitch des sujets de TFE](Meeting-250930-Pitch-Subject)
   - [Réunion du 01/10](Meeting-251001)
   - [Réunion du 07/10](Meeting-251007)
+  - [Réunion du 14/10](Meeting-251014)
 - **Autres**
   - [Bibliographie](Bibliography)
   - [Description des Sprints](Sprints)
