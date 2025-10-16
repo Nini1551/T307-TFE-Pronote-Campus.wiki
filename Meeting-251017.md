@@ -1,7 +1,7 @@
 # 17/10/25 : EPHEC - Galilée 
 ## Présence
 * MARSIAT Isabelle -  Directrice du secteur Tech
-* Alice DHONDT - Horairiste pour les départements Electro-Mécanique et Automatisation ; Professeur dans les départements Electro-Mécanique et Automatisation
+* DHONDT Alice - Horairiste pour les départements Electro-Mécanique et Automatisation ; Professeur dans les départements Electro-Mécanique et Automatisation
 * DELANNOY Hugo - Ancien horairiste pour les départements Electro-Mécanique et Automatisation ; Professeur dans les départements Electro-Mécanique et Automatisation
 * CORDIER Jean-Philippe - Professeur dans les départements Electro-Mécanique et Automatisation
 * BONOMO Céline - Cliente du TFE ; Business Analyst de l'EPHEC
