@@ -20,4 +20,10 @@
 * En cas de sous-activité sur les deux quadrimestres, le professeur peut sélectionner deux répartitions différentes si besoin.
 * Afin de limiter les erreurs et les doublons, le nom des sous-activités est sélectionnable parmi une liste établie selon les besoins globaux de la haute école (*cours théorique*, *travaux pratiques*, ...) ou des besoins plus précis pour chaque secteur ou département (*laboratoire*, *visite externe*, ...).
 
+* Type local
+* Nom = Nom + Q
+* nbr période/semaine = 2
+* colonne nbr d'heure pour un groupe
+* classe = groupe
+* compteur pour chaque sous-activité
 
