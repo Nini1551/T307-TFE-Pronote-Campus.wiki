@@ -20,3 +20,12 @@
 ### Impact des lignes du temps
 
 ### Améliorations de la maquette
+- Serie alter
+- Ligne du temps perrene
+- FAQ pour les cas particulier ==> / pas de gros test
+- Semaines consecutifs
+- Scénarios
+- Validation du prof et confirmation par DD
+- Vacances affichés
+- Gestion S1
+- Nommage des semaines : XS1 => XX/XX au XX/XX
