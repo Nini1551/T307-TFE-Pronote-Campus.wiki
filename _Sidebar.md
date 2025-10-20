@@ -26,6 +26,7 @@
   - [Positionnement de la solution](Solutions)
   - [Analyse technique](Technical-Analysis)
   - [Conception de la solution](Conception)
+  - [Stratégie de validation](Validation)
 - **Réunions**
   - [Réunion du 18/09](Meeting-250918)
   - [Réunion du 25/09](Meeting-250925)
