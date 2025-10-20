@@ -24,6 +24,7 @@
     - [Planning récapitulatif du Travail de Fin d'Études](Planning#planning-récapitulatif-du-travail-de-fin-détudes)
 - **Analyse**
   - [Positionnement de la solution](Solutions)
+  - [Analyse technique](Technical-Analysis)
 - **Réunions**
   - [Réunion du 18/09](Meeting-250918)
   - [Réunion du 25/09](Meeting-250925)
