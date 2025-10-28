@@ -1,4 +1,4 @@
-# [DATE] : Teams - EPHEC - Louvain-la-Neuve
+# 28/10/25 : Teams - EPHEC - Louvain-la-Neuve
 ## Présence
 * VERVAEREN Lucien - 2tudiant de l'EPHEC
 * GOUSENBOURGER Pierre-Yves - Rapporteur académique du projet ; Professeur à l'EPHEC
@@ -8,6 +8,9 @@
 **/**
 
 ## Compte-Rendu
+- Preparer exemple Programmation pas difficile
+- Pour vendredi, powerpoint à envoyer à GOUSENBOURGER
+- Schéma avant/maintenant
 
 
 
