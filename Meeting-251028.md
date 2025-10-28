@@ -1,4 +1,4 @@
-# [DATE] : [LIEU] - [VILLE] - [AUTRES INFORMATIONS]
+# [DATE] : Teams - EPHEC - Louvain-la-Neuve
 ## Présence
 * VERVAEREN Lucien - 2tudiant de l'EPHEC
 * GOUSENBOURGER Pierre-Yves - Rapporteur académique du projet ; Professeur à l'EPHEC
