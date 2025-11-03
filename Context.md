@@ -14,12 +14,14 @@ La construction et la modification d'un horaire académique dans une institution
 * Les professeurs n'ont pas d'autonomie vis-à-vis de la création de leur horaire autre qu'un commentaire qu'ils peuvent laisser. C'est alors aux horairistes de traiter ces données brutes. De plus, suite à un changement des directives de la Co-Fédération Wallonie-Bruxelles, celles-ci vont demander aux établissements une plus grande souplesse dans l'organisation des horaires.
 * La synchronisation indirecte entre StiNet, Azure et Hyperplanning augmente la complexité technique et le risque d'erreur.
 * Les applications d'Hyperplanning sont actuellement hébergées en interne par l'EPHEC. Or, Index Education propose un hébergement externe du serveur. L'EPHEC ne s'est, pour le moment, pas intéressée à cette situation.
+* L'EPHEC n'est pas un établissement figé. Des professeurs quittent l'institution tandis que d'autres arrivent. Les activités académiques peuvent être modifiées. Des groupes classes peuvent être créés et dissous. Des activités académiques peuvent être remodelés. Des salles peuvent ouvrir ou fermer.
   
 À chacune de ces problématiques répond un enjeu. L'ensemble de ceux-ci servira de fil rouge tout au long de ce Travail de Fin d'Études afin d'en définir les objectifs et les contraintes du projet. Ces enjeux sont alors les suivants : 
 * La charge de travail des horairistes doit être limiter à ce qui nécessite une manipulation propre. Tout ce qui peut être automatisée devrait l'être.
 * Les professeurs doivent être en maîtrise de la planification de leurs activités pédagogique pour chaque année académique.
 * Toute modification du système administratif actuel de l'EPHEC doit être testée pour fonctionner correctement avec l'infrastructure actuelle. Il est nécessaire d'éviter le plus possible des dépendances inutiles qui pourraient empêcher la bonne maintenance de l'infrastructure de l'EPHEC.
 * Toute possibilité doit être analysée. Il est donc intéressant d'évaluer la pertinence d'un hébergement externe d'Hyperplanning par Index Education dans son contexte d'utilisation actuelle par l'EPHEC.
+* Comme la situation n'est jamais figée, il est important de trouver une solution la plus adaptable au plus d'alternatives possibles.
 
 ## Objectifs généraux du projet
 
