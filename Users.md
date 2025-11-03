@@ -4,7 +4,7 @@
 
 Dans le cadre de ce Travail de Fin d'Études, le client est une ASBL : l'**EPHEC**, ou **École Pratique des Hautes Études Commerciales**. Il s'agit d'une institution d'enseignement supérieur francophone qui comprend une Haute École, une École Supérieure d'Enseignement pour Adultes et une École de Formation Continue. La personne responsable du suivi de ce projet est **Céline BONOMO**, Business analyst à l'EPHEC, qui sera ici considérée comme la **cliente** du projet.
 
-Mme BONOMO joue l'intermédiaire principale avec les utilisateurs finaux. De par sa position dans l'entreprise, Mme BONOMO possède une grande connaissance technique et historique du fonctionnement de l'infrastructure et de la méthodologie de développement de l'institution. Son objectif au sein de ce projet est d'automatiser au mieux certains procédés tout en responsabilisant les utilisateurs afin de libérer du temps à l'équipe de développement. Dans la situation actuelle, celle-ci a tendance à devoir intégrer et corriger elle-même certaines données au sein de StiNet, ce qui représente une perte de temps considérable sur le long terme.
+Mme BONOMO joue l'intermédiaire principale avec les utilisateurs finaux. De par sa position dans l'entreprise, Mme BONOMO possède une grande connaissance technique et historique du fonctionnement de l'infrastructure et de la méthodologie de développement de l'institution. Son objectif au sein de ce projet est d'automatiser au mieux certains procédés tout en donnant la maîtrise réelle des outils directement aux utilisateurs afin de libérer du temps à l'équipe de développement. 
 
 ## Utilisateurs principaux du projet
 
@@ -20,11 +20,11 @@ Un **directeur de département** est responsable de la gestion d'un **départeme
 
 ### Horairistes
 
-Un **horairiste** est un membre de l'équipe administrative de l'EPHEC qui a la responsabilité de la création des grilles horaires de l'ensemble des départements de l'EPHEC pour chaque année académique. Pour ce faire, les horairistes utilisent un logiciel tiers dédié : **Hyperplanning**. Ils ont les connaissances nécessaires à la gestion des données brutes directement issues de **StiNet**. Ce sont les utilisateurs finaux de l'intégration administrative des **lignes du temps** vers StiNet et Hyperplanning.
+Un **horairiste** est un membre de l'équipe administrative de l'EPHEC qui a la responsabilité de la création des grilles horaires de l'ensemble des départements de l'EPHEC pour chaque année académique. Pour ce faire, certains horairistes, ceux du campus Galilée, utilisent un logiciel tiers dédié : **Hyperplanning**. Ils ont les connaissances nécessaires à la gestion des données brutes directement issues de **StiNet**. Ce sont les utilisateurs finaux de l'intégration administrative des **lignes du temps** vers StiNet et Hyperplanning.
 
 ### Administrateurs techniques
 
-Les **administrateurs techniques** comprennent toutes les personnes ayant les droits administrateurs au sein de l'infrastructure de l'EPHEC et, plus précisément, la gestion des horaires. Leur rôle est de développer, corriger et maintenir les différents outils de l'institution. De par leur position dans l'EPHEC, ils ont une importante connaissance technique de l'ensemble de la gestion informatique de l'infrastructure. Il est important que les administrateurs puissent avoir une vue sur la gestion des **lignes du temps** au sein de l'infrastructure administrative en cas de problème.
+Les **administrateurs techniques** comprennent toutes les personnes ayant les droits administrateurs au sein de l'infrastructure de l'EPHEC et, plus précisément, l'équipe de développement de l'EPHEC. Leur rôle est de développer, corriger et maintenir les différents outils de l'institution. De par leur position dans l'EPHEC, ils ont une importante connaissance technique de l'ensemble de la gestion informatique de l'infrastructure. Il est important que les administrateurs puissent avoir des logs continus de la situation et des vérifications tierces du bon fonctionnement de l'intégration des modules.
 
 ## Utilisateurs indirects du projet
 
