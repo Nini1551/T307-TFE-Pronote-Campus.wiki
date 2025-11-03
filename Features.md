@@ -17,7 +17,8 @@ Le **Minimum Viable Product**, ou **MVP**, représente la première itération f
 * Ces lignes du temps doivent pouvoir être modifiées par les professeurs. Tout changement doit se répercuter sur l'intégration administrative du module.
   * S'il est encore dans les délais académiques, le professeur doit pouvoir modifier lui-même ces lignes du temps, tout en gardant un historique des modifications de ces lignes du temps.
   * Sinon, le professeur doit passer par son directeur de département, qui devra modifier ces lignes du temps via ses accès propres.
-  * Ces modifications hors délais doivent être prises en compte par les horairistes.
+  * Ces modifications hors délais doivent être automatiquement mises à jour sur Hyperplanning dans le cas où les données n'ont pas été changées au préalable. En cas de conflit, les horairistes doivent être notifiés au plus vite afin de pouvoir corriger l'erreur.
+  * En cas de changement dans les attributions, les horairistes doivent en être notifiés afin de pouvoir régler l'erreur au plus vite.
 * Une étude comparative des solutions d'hébergement du serveur Hyperplanning doit être proposée à Mme BONOMO. La comparaison doit être faite entre la solution actuelle d'hébergement interne, par l'EPHEC, et l'hébergement externe, par Index Éducation.
   * L'étude doit comparer les différentes solutions par leurs coûts respectifs au niveau budgétaire et matériel, leur gestion de la sécurité et l'adaptabilité par rapport à la situation actuelle.
   * Une machine virtuelle de test doit être mise en place afin de simuler l'hébergement externe d'un serveur Hyperplanning.
