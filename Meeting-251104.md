@@ -3,6 +3,7 @@
 * VROMAN Marie-Noël - Professeur à l'EPHEC
 * AHMED Wassim - Professeur à l'EPHEC
 * DELVIGNE Yves - Professeur à l'EPHEC
+* SCHALKWIJK Laurent - Professeur à l'EPHEC
 * GOUSENBOURGER Pierre-Yves - Rapporteur académique du projet ; Professeur à l'EPHEC
 * HUYBRECHTS Louis - Auteur du TFE
 
@@ -15,5 +16,6 @@
 * Titre du sujet de Xavier D. : ANALYSE ET INTÉGRATION DE TECHNIQUES "CONSTRAINT PROGRAMMING" ET "OPERATIONS RESEARCH" POUR LA RÉALISATION D'UN OUTIL D'AIDE À LA CRÉATION D'HORAIRES.
 * Aller voir Véronique Leclerc
 * Aller voir Xavier DUBRUILLE.
+* Expliquer mieux Hyperplanning
 
 
