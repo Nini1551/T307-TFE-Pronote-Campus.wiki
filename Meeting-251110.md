@@ -7,6 +7,9 @@
 **/**
 
 ## Compte-Rendu
-
-
+* Trop complexe pour un professeur
+* Dautres nouvelles methodes de répartition :
+  * Contraintes de semaine
+* Gestion des désideratas horaires
+* Analyse Hyperplanning
 
