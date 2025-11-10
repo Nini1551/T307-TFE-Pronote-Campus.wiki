@@ -38,6 +38,7 @@
   - [Réunion du 14/10](Meeting-251014)
   - [Réunion du 17/10](Meeting-251017)
   - [Défense du cahier des charges](Meeting-251104)
+  - [Réunion du 10/11](Meeting-251110)
 - **Autres**
   - [Bibliographie](Bibliography)
   - [Description des Sprints](Sprints)
