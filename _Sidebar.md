@@ -1,6 +1,5 @@
 # Sommaire
 - [Accueil](Home)
-- **Cahier des charges**
   - [Problème et Contexte](Context)
     - [Contexte du projet](Context#contexte-du-projet)
     - [Problématique et Enjeux](Context#problématique-et-enjeux)
@@ -22,13 +21,6 @@
   - [Planification et Mise en route](Planning)
     - [Versions successives intermédiaires](Planning#versions-successives-intermédiaires)
     - [Planning récapitulatif du Travail de Fin d'Études](Planning#planning-récapitulatif-du-travail-de-fin-détudes)
-- **Analyse**
-  - [Positionnement de la solution](Solutions)
-  - [Analyse technique](Technical-Analysis)
-  - [Conception de la solution](Conception)
-  - [Stratégie de validation](Validation)
-  - [Stratégie de sécurité et RGPD](Security)
-  - [Mise en œuvre de la méthodologie](Methodology-Implementation)
 - **Réunions**
   - [Réunion du 18/09](Meeting-250918)
   - [Réunion du 25/09](Meeting-250925)
