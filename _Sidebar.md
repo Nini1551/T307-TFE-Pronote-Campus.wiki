@@ -21,6 +21,13 @@
   - [Planification et Mise en route](Planning)
     - [Versions successives intermédiaires](Planning#versions-successives-intermédiaires)
     - [Planning récapitulatif du Travail de Fin d'Études](Planning#planning-récapitulatif-du-travail-de-fin-détudes)
+  - [Positionnement de la solution](Solutions)
+  - [Analyse technique](Technical-Analysis)
+  - [Conception de la solution](Conception)
+  - [Stratégie de validation](Validation)
+  - [Stratégie de sécurité et RGPD](Security)
+  - [Mise en œuvre de la méthodologie](Methodology-Implementation)
+
 - **Réunions**
   - [Réunion du 18/09](Meeting-250918)
   - [Réunion du 25/09](Meeting-250925)
