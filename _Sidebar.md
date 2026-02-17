@@ -26,7 +26,6 @@
   - [Défense du cahier des charges](Meeting-251104)
   - [Réunion du 10/11](Meeting-251110)
   - [Formation Hyperplanning](Meeting-251127)
-  - [Réunion du 02/02](Meeting-260202)
 - **Autres**
   - [Bibliographie](Bibliography)
   - [Description des Sprints](Sprints)
