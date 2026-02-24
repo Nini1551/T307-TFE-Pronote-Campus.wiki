@@ -40,6 +40,7 @@
   - [Réunion du 10/11](Meeting-251110)
   - [Formation Hyperplanning](Meeting-251127)
   - [Réunion du 02/02](Meeting-260202)
+  - [Réunion du 24/02](Meeting-260224)
 - **Autres**
   - [Bibliographie](Bibliography)
   - [Description des Sprints](Sprints)
