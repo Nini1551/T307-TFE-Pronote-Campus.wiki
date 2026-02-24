@@ -8,6 +8,10 @@
 **/**
 
 ## Compte-Rendu
-
+* Ecrire l'optimisation de l'architecture d'ePerso et StiNet
+* Schéma de BDD
+* Proposer du coverage pour les tests
+* Documenter les tests + exemples
+* Implantation de données de tests en DB
 
 
