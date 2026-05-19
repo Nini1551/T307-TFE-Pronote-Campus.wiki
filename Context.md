@@ -25,7 +25,7 @@ La construction et la modification d'un horaire académique dans une institution
 
 ## Objectifs généraux du projet
 
-Ce Travail de Fin d'Études vise à aider l'équipe de développement de l'EPHEC à avoir une meilleure cohérence de l'enchaînement des activités pédagogiques au travers des horaires. La complexité va donc augmenter mais doit être atténuée pour les horairistes par les processus informatiques mis en place. Dans cette optique, voici les objectifs généraux de ce projet :  
+Ce Travail de Fin d'Études vise à aider l'équipe de développement de l'EPHEC à avoir une meilleure cohérence de l'enchaînement des activités pédagogiques au travers des horaires. La complexité va donc augmenter mais doit être atténuée pour les horairistes par le processus informatique mis en place. Dans cette optique, voici les objectifs généraux de ce projet :  
   
 1. Mettre en place une interface qui permet aux professeurs de fournir aux horairistes, pour l'année académique suivante et chacune de leurs activités d'apprentissage, une répartition structurée du nombre d'heures dont ils ont besoin pour chaque sous-activité, et ce pour chaque semaine académique. Le professeur devra ainsi diviser ses activités d'apprentissage en **sous-activités** en fonction de besoins matériels spécifiques qui devront être décrits à destination des horairistes. Pour plus de facilité, cette organisation sera désormais nommé **ligne du temps**. 
   
