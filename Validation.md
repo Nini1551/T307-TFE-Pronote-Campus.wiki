@@ -35,7 +35,7 @@ Pour mener cette stratégie, plusieurs outils sont mobilisés. Le debug induit d
 
 ## Critères de validation et de réussite
 
-Le succès du projet est conditionné par des indicateurs clairs et mesurables. Premièrement, l'intégrité des données doit être totale : 100% des lignes du temps validées par les directeurs doivent être présentes et conformes dans Pronote Campus. Deuxièmement, la stabilité du système est impérative ; aucune régression ne doit être observée dans les fonctions existantes d'ePerso. Enfin, le critère d'efficience opérationnelle sera validé par les horairistes : la réduction du temps de traitement manuel et la disparition des ambiguïtés dans les demandes des professeurs constitueront la preuve finale de la réussite du module.
+Le succès du projet est conditionné par des indicateurs clairs et mesurables. Premièrement, l'intégrité des données doit être totale : 100% des lignes du temps validées par les directeurs doivent être présentes et conformes dans Pronote Campus. Deuxièmement, la stabilité du système est impérative ; aucune régression ne doit être observée dans les fonctions existantes d'ePerso. Enfin, le critère d'efficience opérationnelle sera validé par les horairistes : la réduction du temps de traitement manuel et la disparition des ambiguïtés dans les demandes des professeurs constitueront la preuve finale de la réussite des modules.
 
 ## Validation intégrée et finale
 
