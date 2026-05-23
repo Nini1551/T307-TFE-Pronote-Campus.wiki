@@ -10,7 +10,7 @@ L'approche retenue suit un cycle de tests progressifs, partant du code isolé po
 
 ### Validation individuelle
 
-La validation individuelle, ou **tests unitaires**, se concentre sur les composants isolés du module. Dans le contexte de la ligne du temps, cela concerne principalement les méthodes pures: calcul du solde d'heures restantes, vérification de la validité d'une saisie par rapport au total de l'activité d'apprentissage (AA), et le formatage des données. Cette approche permet d'automatiser la vérification des cas limites, comme la saisie d'heures négatives ou le dépassement du quota annuel, garantissant une base de code avant l'intégration.
+La validation individuelle, ou **tests unitaires**, se concentre sur les composants isolés du module. Dans le contexte de la ligne du temps, cela concerne principalement les méthodes pures: calcul du solde d'heures restantes, vérification de la validité d'une saisie par rapport au total de l'activité d'apprentissage (AA). Cette approche permet d'automatiser la vérification des cas limites, comme la saisie d'heures négatives ou le dépassement du quota annuel, garantissant une base de code avant l'intégration.
 
 ### Validation fonctionnelle
 
