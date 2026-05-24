@@ -46,4 +46,4 @@ Les différents livrables sont ici classés par Epic et ensuite par sprint. Il e
 
 J'ai l'ambition de défendre ce Travail de Fin d'Études durant la session de juin. Seront dès lors reprises dans ce tableau récapitulatif les échéances académiques, dont le calendrier est placé ci-joint, ainsi que les différentes échéances convenues avec la cliente du projet ou le rapporteur, et les différentes réunions et moments importants qui ont pu avoir lieu. Ce planning sera tenu à jour et corroboré au fur et à mesure de l'avancement du projet.  
 
-<img width="1690" height="942" alt="image" src="https://github.com/user-attachments/assets/1eb45ee3-1844-45ba-ab91-1f646fc90da5" />
+<img width="1690" height="658" alt="image" src="https://github.com/user-attachments/assets/1eb45ee3-1844-45ba-ab91-1f646fc90da5" />
