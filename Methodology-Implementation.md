@@ -4,13 +4,9 @@
 
 ## Outils de gestion et de suivi utilisés
 
-### GitHub
+### Azure
 
-### Wiki GitHub
-
-### GitHub Projects
-
-### Clockify
+### Azure DevOps
 
 ## Suivi client et encadrement académique
 
