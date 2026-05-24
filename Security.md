@@ -30,10 +30,6 @@ Le projet suit une stricte segmentation des environnements. Le serveur de test, 
 
 Le projet s'inscrit dans une démarche de Privacy by Design. Bien que les données étudiantes soient exclues du périmètre, le traitement des données des professeurs est soumis au RGPD. La centralisation des "lignes du temps" au sein de StiNet permet de supprimer l'usage de fichiers Excel locaux, réduisant ainsi drastiquement le risque de fuite accidentelle. Le principe de minimisation est appliqué : seules les informations strictement nécessaires à la confection de l'horaire sont collectées.
 
-## Justification des contre-mesures
-
-Les solutions retenues équilibrent sécurité et contraintes techniques. L'utilisation de l'AD existant évite la création d'un silo de mots de passe supplémentaire, réduisant les vecteurs d'attaque. Le passage par une base tampon de validation est justifié par la nécessité de gouvernance des données : il transforme une contrainte technique en un point de contrôle administratif indispensable. Enfin, l'usage de serveurs de test miroirs est la seule contre-mesure efficace contre le risque de corruption de la base administrative lors d'imports massifs.
-
 ## Plan de suivi et d’audit
 
 La traçabilité des actions est assurée par un journal d'audit (Logs) intégré au module. Chaque soumission, modification ou validation d'une ligne du temps est tracée avec l'horodatage et l'identifiant utilisateur issu de l'AD. Ces logs, combinés aux rapports d'erreurs des services web de Pronote Campus, permettent une surveillance continue de la santé du système. En cas d'anomalie, cette traçabilité permet de remonter à la source de l'erreur, garantissant ainsi une réactivité optimale de l'équipe de développement.
