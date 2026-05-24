@@ -14,7 +14,7 @@ La validation individuelle, ou **tests unitaires**, se concentre sur les composa
 
 ### Validation fonctionnelle
 
-Cette étape vérifie que les fonctionnalités répondent aux exigences métier décrites dans le cahier des charges. L'accent est mis sur le workflow de validation administrative : on teste si une ligne du temps soumise par un professeur arrive bien dans l'interface des Directeurs de département, et si ces derniers peuvent effectivement la valider ou la renvoyer pour correction. On valide également que les contraintes de "sous-activités" (besoins en locaux spécifiques) sont correctement enregistrées dans la base intermédiaire et qu'aucune donnée n'est altérée lors du processus d'approbation.
+Cette étape vérifie que les fonctionnalités répondent aux exigences métier décrites dans le cahier des charges. L'accent est mis sur le workflow de validation administrative : on teste si une ligne du temps soumise par un professeur arrive dans l'interface des Directeurs de département, et si ces derniers peuvent effectivement la valider ou la renvoyer pour correction. On valide également que les contraintes de "sous-activités" (besoins en locaux spécifiques) sont correctement enregistrées dans la base intermédiaire et qu'aucune donnée n'est altérée lors du processus d'approbation.
 
 ### Validation d’intégration dans l’environnement client
 
