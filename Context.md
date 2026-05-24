@@ -37,4 +37,4 @@ Ce Travail de Fin d'Études vise à aider l'équipe de développement de l'EPHEC
   
 5. Critiquer la solution actuelle de la gestion administrative des horaires par l'EPHEC. Cette étude a pour but d'analyser les qualités et les défauts de l'infrastructure actuelle afin de pouvoir, à terme, proposer des pistes d'amélioration et de réflexion pour le système global.  
   
-<img width="828" height="356" alt="Première maquette de ligne du temps" src="https://github.com/user-attachments/assets/4d425fd9-b23c-4d76-938b-de92daabe129" />
+<img width="829" height="356" alt="Première maquette de ligne du temps" src="https://github.com/user-attachments/assets/4d425fd9-b23c-4d76-938b-de92daabe129" />
