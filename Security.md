@@ -6,7 +6,7 @@ Dans le cadre de ce projet, les biens à protéger se divisent en deux catégori
 
 ## Analyse des menaces et priorisation des risques
 
-La menace principale réside dans l'usurpation d'identité ou l'accès non autorisé, qui permettrait à un utilisateur de modifier la planification d'un collègue, créant ainsi des conflits insolubles dans Pronote Campus. Un autre risque majeur est la rupture d'intégrité lors de la synchronisation : une injection de données malformées entre la base tampon et StiNet pourrait corrompre l'ERP administratif. Enfin, le risque de divulgation de données professionnelles est pris en compte, car la visibilité des lignes du temps doit être strictement cloisonnée par département pour respecter la confidentialité des charges de travail.
+La menace principale réside dans l'usurpation d'identité ou l'accès non autorisé, qui permettrait à un utilisateur de modifier la planification d'un collègue, créant ainsi des conflits insolubles dans Pronote Campus. Un autre risque majeur est la rupture d'intégrité lors de la synchronisation : une injection de données malformées entre la base tampon et StiNet pourrait corrompre l'ERP administratif Stinet. Enfin, le risque de divulgation de données professionnelles est pris en compte, car la visibilité des lignes du temps doit être strictement cloisonnée par département pour respecter la confidentialité des charges de travail.
 
 ## Stratégie de protection et contre-mesures
 
