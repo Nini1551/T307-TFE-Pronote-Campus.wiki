@@ -2,7 +2,7 @@
 
 ## Identification des biens à protéger
 
-Dans le cadre de ce projet, les biens à protéger se divisent en deux catégories . D'une part, les données à caractère personnel (DCP) : bien que le système ne manipule pas de données étudiantes, il traite l'identité des professeurs, leurs charges de travail et leurs répartitions horaires. D'autre part, le patrimoine informationnel de l'EPHEC : l'association des cours (AA), les structures de bacheliers et les besoins logistiques constituent des données stratégiques dont l'altération ou la perte compromettrait la rentrée académique. L'intégrité de la "ligne du temps" est donc le bien le plus critique à préserver.
+Dans le cadre de ce projet, les biens à protéger se divisent en deux catégories. D'une part, les données à caractère personnel (DCP) : bien que le système ne manipule pas de données étudiantes, il traite l'identité des professeurs, leurs charges de travail et leurs répartitions horaires. D'autre part, le patrimoine informationnel de l'EPHEC : l'association des cours (AA), les structures de bacheliers et les besoins logistiques constituent des données stratégiques dont l'altération ou la perte compromettrait la rentrée académique. L'intégrité de la "ligne du temps" est donc le bien le plus critique à préserver.
 
 ## Analyse des menaces et priorisation des risques
 
@@ -28,7 +28,7 @@ Le projet suit une stricte segmentation des environnements. Le serveur de test, 
 
 ## Conformité RGPD
 
-Le projet s'inscrit dans une démarche de Privacy by Design. Bien que les données étudiantes soient exclues du périmètre, le traitement des données des professeurs est soumis au RGPD. La centralisation des "lignes du temps" au sein de StiNet permet de supprimer l'usage de fichiers Excel locaux, réduisant ainsi drastiquement le risque de fuite accidentelle. Le principe de minimisation est appliqué : seules les informations strictement nécessaires à la confection de l'horaire sont collectées.
+Le projet s'inscrit dans une démarche de Privacy by Design. Bien que les données étudiantes soient exclues du périmètre, le traitement des données des professeurs est soumis au RGPD. La centralisation des "lignes du temps" au sein de StiNet permet de supprimer l'usage de fichiers Excel locaux, réduisant ainsi drastiquement le risque de fuite accidentelle. Le principe de minimisation est ici appliqué : seules les informations strictement nécessaires à la confection de l'horaire sont collectées.
 
 ## Plan de suivi et d’audit
 
