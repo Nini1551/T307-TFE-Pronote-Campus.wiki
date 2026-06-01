@@ -6,4 +6,4 @@
 * [Réglement des études et des examens](https://www.ephec.be/sites/default/files/2025-09/RGEE%202025-2026_0.pdf), EPHEC - Haute Ecole.
 * [Projet pédagogique, social et culturel des Ecoles du Pouvoir Organisateur](http://www.enseignement.be/index.php?page=25441), Fédération Wallonie-Bruxelles.
 * [Réglement du travail](https://emploi.belgique.be/fr/themes/reglementation-du-travail), Service Public Fédéral - Emploi, Travail et Concertation sociale.
-* [Mission de l'école chrétienne](https://enseignement.catholique.be/wp-content/uploads/2022/02/mission_ec_2021-v03.pdf), Enseignement catholique.
+* [Documentation Pronote Campus](https://www.index-education.com/fr/documentation-pronote-campus.php)
